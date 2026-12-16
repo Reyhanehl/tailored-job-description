@@ -1,0 +1,18 @@
+# Build output: attached to GitHub Releases, not committed
+dist/
+
+# Maintainer notes and anything private: never in the public repository
+CONTEXT.md
+HOW_TO_PUBLISH.md
+private/
+*private*
+.env
+.env.*
+
+# Test runs with full model outputs
+tests/runs/
+
+# Editors and systems
+.DS_Store
+Thumbs.db
+__pycache__/
