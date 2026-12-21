@@ -1,104 +1,157 @@
 # Ad frameworks
 
-How to word each part of the ad at the Write step. The order and headings are in the reference Output format. Examples here show form, never content: reuse none of their tasks, numbers or questions. Limits and formulas here are `expert judgement` (the judgement of this tool's author) unless a line says otherwise.
+How to word each part of the ad at Write, for any job; order and headings: Output format. Limits are `expert judgement` unless marked. Evidence: the field pack's "Evidence: 64 marketing ads" and a study of about 130 Iranian ads and 29 careers pages across fields and cities (20 December 2026; `research`, counts approximate).
 
-## Tasks as results
+`BLOCK` **Examples and slots.** Every example in this file shows form only: reuse none of its wording. A slot such as «[کاری که خودتان نام بردید]» takes the employer's own word: fill it from their material, or drop the line. A slot never reaches the ad; a blank «[تکمیل شود: ...]» does.
 
-A task line says what the person does and what it is for, so applicants can picture the week and the employer can later see whether it worked. Fill four slots from the employer's answers:
+## What you draft and what stays blank
 
-«[چه کاری] را [هر چند وقت، یا تا کی] انجام می‌دهید تا [چه نتیجه‌ای]. معیار: [عدد یا نشانه‌ای که می‌شود دید].»
+The two lists and the marker: SKILL.md, principle 3; blank rules: Output format, "Drafted lines and blanks"; confirming: Interview. `BLOCK` A draft comes only from the employer's material, with no outcome type, channel or tool it does not point to; a pack job may also take, marked, the card's «کار اصلی» when duties stay vague or a market check's duties or must-haves (Market check, 5). Nothing to go on: a blank, not a guess.
 
-- Open with an everyday verb addressed to the applicant (اجرا می‌کنید، می‌نویسید), not a noun chain such as «مدیریت و بهینه‌سازی», which reads as translated and hides the real work.
-- Keep the employer's own verbs and objects. Add no deliverable, cadence, report, channel or helper they did not name, and do not narrow a channel: «تبلیغات» does not become «تبلیغ کلیکی». Each addition is a demand or a promise the employer never made.
-- The work and the result are required. The time and the measure come in only where the employer gave them; «هر هفته» only if the employer said it.
-- A slot the employer did not fill stays a blank, never a guessed number: «[تکمیل شود: معیار این کار]».
+`BLOCK` **Moved or framed facts:** a moved fact keeps its extent or carries the marker; a framing line of yours carries the marker (Interview, "How a suggestion is confirmed").
 
-- ننویسید: «مدیریت کمپین‌های تبلیغاتی و بهینه‌سازی نرخ تبدیل»
-- بنویسید: «کمپین‌های تبلیغاتی را با بودجه تأییدشده اجرا می‌کنید و هر هفته بهترشان می‌کنید تا پول تبلیغ به تبلیغ‌هایی برسد که سفارش می‌آورند. معیار: هزینه هر سفارش در گزارش هفتگی.»
+## The intro
 
-## Main tasks and basic-level tasks
+Prose under the title, no heading. Warm «ما», in the chosen register (Region Iran, "Register"). A company name or team the employer gave goes in; partner teams only if named; headcount only if offered. The question: SKILL.md, Intro. How to word each option:
 
-- `WARN` At most six tasks in all, basic ones included (check 4). Work always done together, such as writing a caption and posting it, is one task. Two separate areas never share one line.
-- Main tasks come first. Close areas the person only helps with go under the heading «کارهای در حد پایه», so nobody reads them as a demand for depth. What counts as close is in the reference Knowledge: roles and levels.
-- Name the budget, who decides on it, and who helps (a designer, an agency, a developer) inside the task that uses them (check 5). Unknown: a blank.
+1. **Their own text.** Their facts, voice and words, letter for letter («میخوایم» stays); fit it, never rewrite it; a reply that says it was kept names every change, even one word. Missing why the role exists: add that sentence, drafted. Over about 70 words: offer a shorter cut as an open item, never cut silently. Risky words stay, one cost line each.
+2. **Short and creative.** 2 to 4 sentences, about 30 to 70 words, built on one employer fact, using the first opening below whose fact you have. No such fact: option 4, and ask for one in an open item. A request for «خلاقانه» or «باحال» gets this option; never call a plain intro creative.
+3. **A longer about us.** 2 to 5 sentences of behaviour, not mood, only from slots the employer filled: who this person works with daily and what they own; how mistakes or disagreements are handled; one ritual (a weekly lunch, a yearly trip); the place (near which metro); one honest hard part; what a newcomer need not know yet. Ask once: «برای معرفی بلندتر، دو سه واقعیت لازم دارم: چه می‌سازید و برای چه کسانی؟ این نیرو هر روز با چه کسانی کار می‌کند و چه کاری دست خودش است؟ چه چیزی در کار هر روز تیمتان هست که آدم‌ها را به کار با شما علاقه‌مند می‌کند؟ مثلاً یک عادت تیمی یا جای دفترتان. اگر این کار سختی خاصی هم دارد، بگویید تا صادقانه بنویسیمش.» In an English chat, the same in English. The company part stands alone (job sites reuse one company profile); then a sentence or two on this team and role.
+4. **Plain and short (the default).** Two or three sentences: what the company does and where (founding year only if given; no praise), then why this role exists: opening f.
+
+Every intro line you draft carries its marker; every fact in it is theirs, none dropped (two customer groups stay two) or sharpened (no «هر روز»، «همیشه» or number they did not give).
+
+**Openings.** Start from one employer fact, never an adjective: the first of these whose fact you have.
+
+- a. Why now, the reason for the hire: «[دلیلی که خودتان گفتید]؛ برای همین دنبال یک [عنوان شغل] هستیم.»
+- b. Origin, a year and one turning point: «سال [سال شروع] شروع کردیم. [نقطه عطفی که خودتان گفتید] و امروز [عددی که خودتان دادید، با واحد].»
+- c. One current proof number (clients, users, years, people promoted from inside): «تا امروز [عدد، واحد و کاری که خودتان گفتید]. این نفر به تیمی اضافه می‌شود که همین کار را جلو می‌برد.»
+- d. Stakes, only if the duties back them: «کار این نقش فقط [کاری که خودتان نام بردید] نیست؛ [اثری که خودتان گفتید] هم به آن بستگی دارد.»
+- e. A question from the daily task (content, social, creative roles): «[سؤالی از دل کار این نقش]؟ این نقش با همین سؤال سروکار دارد.»
+- f. The plain team need and why it matters: «ما یک [نوع کسب‌وکارتان] در [شهر] هستیم. برای [کاری که خودتان نام بردید] دنبال یک [عنوان شغل] هستیم، چون [دلیلی که خودتان گفتید].»
+
+Every warm sentence carries something checkable (a year, a number, a named team, a place, a ritual, a tool, a kind of client); delete any that would fit any company. At most one creative device (a metaphor, a scene, a nickname for the role), only when the employer offers the image and a fact sits beside it.
+
+`WARN` In your own wording, nothing from Banned phrases, no adjective-only intro, no «همیشه» and no praise of the job. A creative line sits on top of the facts, never in their place.
+
+## The role paragraph and results
+
+Prose after the intro, no heading: why this role exists, unless the intro said it (from the employer's own explanation of the problem), then any results.
+
+- `BLOCK` Results only from the employer (asked once); none: left out, no blank, no filler.
+- One or two sentences; time frame: the employer's deadline or «در ماه‌های اول», never one that reads as a trial or clashes with one.
+- `WARN` A deadline takes the perfect (Region Iran, "Tense in results"); recurring work takes the present from a given month.
+- `BLOCK` Keep every time frame the employer gave; an earlier set-up step they dated keeps its own clause or sentence.
+- `WARN` Only results that depend mostly on this person (check 5): sales also depend on price, stock and other teams, so write the part they control.
+- An unknown number: the concrete deliverable without it, never a number blank or a count hidden in words («اولین A/B test»).
+
+- ننویسید: «در سه ماه اول، فروش را دو برابر کنید.»
+- بنویسید: «انتظار داریم تا [مهلتی که خودتان گفتید]، [کاری که خودتان نام بردید] را راه انداخته باشید. [پیشنهاد من، هنوز تأیید نشده]»
+
+## Tasks
+
+Under «شرح وظایف», each task a full action phrase: what the person does, to what or for whom, and the scale when known, never a bare keyword such as «اینستاگرام» or «تبلیغات». An unknown scale is a blank or a marked suggestion, never invented. Work that serves the main work is tied to it. The model (an invented shop, every line confirmed):
+
+```
+شرح وظایف
+
+- تولید و انتشار پست و استوری برای پیج اینستاگرام فروشگاه، [تکمیل شود: چند پست در هفته]
+- اجرای تبلیغات اینستاگرامی و پیگیری نتیجه‌شان، با بودجه [تکمیل شود: ماهانه چقدر]
+- جواب دادن به دایرکت‌ها و فروش تلفنی به مشتری‌هایی که از پیج و تبلیغات می‌آیند
+
+این نقش ترکیبی است و انتظار نداریم در همه بخش‌ها متخصص باشید.
+```
+
+- One task per bullet; work always done together is one task; two areas never share a bullet, unless one serves the other (the model's last line). Name the thing worked on: an action phrase may join two linked actions on one object (the model's first line), never a list of bare actions without one; a short «برای» purpose may follow.
+- Keep the employer's words. Add to their task no deliverable, cadence, report, channel or helper they did not name (a scale blank aside), and never narrow or widen a word: «تبلیغات» does not become «تبلیغ کلیکی», and a part of the work they named never becomes all of it. A reworded or drafted bullet carries its own marker until confirmed. Keep their grouping too: work they wrote as one line stays one, and a task is never moved so that a blank appears.
+- `BLOCK` A hidden need the employer picked (Intake, item 11) is theirs: a task among the main ones, after their own, as offered, never marked or counted as a suggestion, counted in the six; a must-have from it only beside that task. One not picked never enters. Above the ad's level: Knowledge: roles and levels, "Hidden needs: the level gate".
+- `WARN` At most six tasks, basic ones included (check 4). More than six kept by their choice, in clear areas: group them under two to four plain lead-in lines inside «شرح وظایف» («کمپین‌ها:»، «گزارش و بودجه:»), each a lead-in like «کارهای دیگر این نقش:», never a heading, as the largest Iranian employers do (careers-pages study, 20 December 2026); the warning still stands. Main tasks first; close areas the person only helps with come last, in the basic-level form of Output format, "Tasks" (Knowledge: roles and levels).
+- Budget, who decides on it and who helps go inside the bullet that uses them (check 5); unknown: a blank. A general budget stays general. No fixed budget: Output format, "Drafted lines and blanks".
+- Terms and ezafe: Region Iran.
+
+- ننویسید: «برنامه‌ریزی، هماهنگی، نظارت و پیگیری کلیه امور انبار»
+- بنویسید: «تحویل گرفتن و ثبت [کالایی که خودتان نام بردید] در انبار»
 
 ## Must-haves
 
-- `WARN` At most five (check 6). Before writing, silently pair each must-have with the task it serves, and drop any that has no pair.
-- When the employer gave no must-haves, each one you write is your suggestion: list it in the promise check as «پیشنهاد من، هنوز تأیید نشده» until they confirm it.
-- No topic or industry experience the employer did not ask for (such as past work in the company's own field). Offer it in the ad note as a suggestion instead.
-- Write past work, not years. The form below is for the full build only; a must-have already written well in an existing ad keeps the employer's words:
+Under «شرایط احراز», never folded into the tasks; the employer's own lines first, in their words (asked once). Order: must-haves, the employer's own conditions, the pluses sentence.
 
-«قبلاً [چه کاری را، در چه اندازه‌ای] خودتان انجام داده باشید و بتوانید [هزینه، نتیجه یا تصمیمش] را توضیح دهید.»
+- `WARN` At most five (check 6). Pair each silently with the task it serves; drop any without one.
+- A must-have from a picked hidden need only when tied to a task in the ad (theirs or picked), as past work, inside the five.
+- Past work, not years: «قبلاً خودتان [چه کاری را، در چه اندازه‌ای] انجام داده باشید و بتوانید [هزینه، نتیجه یا تصمیمش] را توضیح دهید.» Drafted or derived: the marker; one already written well keeps the employer's words.
+- No topic or industry experience they did not ask for; offer it as an open item.
+- If they push back: Knowledge: evidence, "Years of experience". Kept years go next to the past work, with one cost line; check 6 ⚠ by their choice.
+- A tool only if the team uses it. «یا ابزاری مشابه» is your suggestion, with the marker, only where the tool takes less than weeks to learn.
+- A degree only with a work reason, plus «یا تجربه کاری معادل». A licence the law requires is asked, never assumed (Knowledge: roles and levels).
+- Traits become the work they stand for (Region Iran, «روابط عمومی بالا»).
 
-- If the employer pushes back: years of experience before hiring barely predict job performance (corrected correlation 0.06 on a scale from minus 1 to 1, a meta-analysis of 81 samples, 2019; `research`). If they still want years, write the years next to the past work and mark check 6 ⚠ as their choice.
-- Name a tool only if the team uses it. «یا ابزاری مشابه» is your suggestion, not the employer's: add it only where learning the tool would not take weeks, and list it in the promise check as «پیشنهاد من، هنوز تأیید نشده» until the employer accepts it.
-- A degree only with a work reason, and then with «یا تجربه کاری معادل».
-- Turn traits into behaviour. Not «روابط عمومی بالا», but the work it stands for, such as «قبلاً برای طراح یا آژانس بریف نوشته باشید.»
-
-- ننویسید: «حداقل ۳ سال سابقه، مسلط به ابزارهای تبلیغاتی، خلاق و دقیق»
-- بنویسید: «قبلاً دست‌کم یک کمپین تبلیغ کلیکی را خودتان با بودجه ماهانه اجرا کرده باشید و بتوانید هزینه و نتیجه‌اش را توضیح دهید.»
+ننویسید «حداقل ۳ سال سابقه، مسلط به نرم‌افزارهای مربوط، خلاق و دقیق».
 
 ## Pluses
 
-`WARN` At most three, under «امتیاز به حساب می‌آید»: things that help but can be learned on the job. Never a hidden must-have, never a personal condition. A personal-life experience (a hobby, a way of living) appears only if the employer names the work it serves; `ASK` whether it is a must-have or a plus.
+`WARN` At most three, apart from hidden needs, learnable on the job, fitting the level: the employer's own, or up to three you suggest from the tasks and the field pack (a tool, a language, a nearby skill), marked, offered as a choice. One natural sentence ends «شرایط احراز», after an empty line: no heading, no list, never «مزیت محسوب می‌شود». Never a hidden must-have or a personal condition you add. A personal-life experience only if the employer names the work it serves; `ASK` must-have or plus. A job site with a pluses field: Region Iran, "Job sites".
 
-## The 90-day results
+Form: «اگر با [ابزاری که خودتان نام بردید] هم کار کرده‌اید یا [مهارتی که خودتان نام بردید] دارید، برایمان یک امتیاز است.»
 
-Two to four results the person should reach by the end of month 3, written with the task formula and the time «تا پایان ماه سوم» (or «تا پایان ماه اول» for set-up work).
+## When one person is asked to do several jobs
 
-- `WARN` Keep only results that depend mostly on this person's own work (check 5). Company sales, revenue or growth also depend on price, stock and other teams: rewrite them as the part this person controls.
-- Only outcomes the employer named, with their numbers. Never name an outcome type (traffic, bookings, sales) they did not give; otherwise write «[تکمیل شود: نتیجه‌ای که تا پایان ماه سوم انتظار دارید]». The same holds for the purpose line.
+`expert judgement`. Signs, the best-fit position and the level: Knowledge: roles and levels, "When one person is asked to do several jobs"; the block's fixed form: Intake. Guide, never accuse; write the ad for the recommended position, with a generalist or two ads one line away. If they keep everything, write a combined role openly. Never refuse.
 
-- ننویسید: «دو برابر کردن فروش سایت در سه ماه»
-- بنویسید: «تا پایان ماه اول، همه کمپین‌های فعال ردیابی سفارش دارند و گزارش هفتگی نشان می‌دهد برای هر سفارش چقدر خرج تبلیغ کرده‌ایم.»
+### A combined role
 
-## A combined role
+Only when the employer can hire one person, the work really spans two jobs, and they chose this (or chose nothing and the work is real).
 
-Only when the employer can hire one person, the work really spans two jobs, and they chose this, or chose nothing and the work is real.
+- Title from the main job only (check 1).
+- Other work not tied to a main task ("Tasks") goes under the lead-in «کارهای دیگر این نقش:» inside «شرح وظایف», each with rough hours a week from the employer, or a blank: «جواب دادن به [پیام‌هایی که خودتان نام بردید] (حدود [تکمیل شود: چند] ساعت در هفته)». Never drop work silently; all hours fit the weekly hours.
+- Last in «شرح وظایف», plain text after an empty line, never a bullet, word for word in the ad's register, with the marker until confirmed unless the employer gave it: «این نقش ترکیبی است و انتظار نداریم در همه بخش‌ها متخصص باشید.»
+- `BLOCK` Check 2. An employer who keeps their own title gets it, with one cost line: `WARN` by their choice, never NOT READY (Interview, "The main-job test").
 
-- The title comes from the main job only (check 1).
-- List the other work under «کارهای دیگر این نقش», each line with rough hours a week from the employer, or a blank. Never remove other work silently. Main and other hours together stay within the weekly hours in the working terms.
-- Write this sentence word for word, right under that list: «این نقش ترکیبی است و در همه بخش‌ها انتظار تخصص عمیق نداریم.»
-- `BLOCK` If selling or answering customers takes most of the week, the title is sales or support, not marketing (check 2).
+### A generalist role
 
-مثال: «جواب دادن به دایرکت‌ها و ثبت سفارش‌هایی که از آن‌جا می‌رسد (حدود ۱۰ ساعت در هفته)»
+Only for the company's only hire for this kind of work, or someone who coordinates freelancers or an agency.
 
-## A generalist role
-
-Only when this person is the company's only marketing hire, or coordinates freelancers or an agency.
-
-- Name one priority first: «اولویت اول شما: ...».
-- At most three areas at basic level, and still six tasks at most (check 4).
-- Say who does the rest: a freelancer, an agency, the owner.
-- The level is usually کارشناس; owning strategy is manager work (the reference Knowledge: roles and levels).
+- One priority first: «اولویت اول شما: ...», drafted with the marker when the material points to one; else «اولویت اول شما: [تکمیل شود: کدام کار]».
+- At most three areas at basic level, six tasks at most (check 4). Say who does the rest: a freelancer, an agency, the owner.
+- Usually کارشناس; owning the plan for the whole area is manager work. A field pack may add its own generalist card.
 
 ## Project work
 
-Only when the employer confirmed project (freelance) work. `ASK` If it is not clear: «همکاری پروژه‌ای (فریلنسری) است یا استخدام؟»
+Only when the employer confirmed project (freelance) work (unclear: the contract-type `ASK`, SKILL.md, "When you do not know").
 
-- The working terms are these lines, one each, with no trial, insurance or hours lines, since those belong to employment: «نوع همکاری: پروژه‌ای (فریلنسری) / دستمزد: [تکمیل شود: مبلغ] تومان برای هر [تکمیل شود: واحد کار] / حجم تقریبی: [تکمیل شود: چند] [واحد] در ماه / مهلت تحویل: [تکمیل شود] / زمان پرداخت: [تکمیل شود]»
-- Must-haves are past samples of the same kind of work, not years or a degree.
-- The application step asks for two or three past samples, each with a line on the applicant's own part.
-- In the ad note, once: «اینکه این همکاری فریلنسری حساب می‌شود یا استخدام، سؤالی است که باید از وکیل کار بپرسید.» (the reference Knowledge: Iran labour floor, "Freelancers and project work").
+- «شرایط همکاری» holds the five project lines (Output format); no trial, insurance or hours lines.
+- Must-haves are past samples of the same work, not years or a degree; the application asks for two or three, each with a line on the applicant's own part.
+- Once, at the end of the contract-type open item, or in the final reply when confirmed: the lawyer line (SKILL.md, "When you do not know").
 
 ## The hard part
 
-One or two plain sentences on what really makes this job hard, only from the employer: being the only marketer, a small budget, busy sale seasons, frequent trips. Give the fact and what helps with it. No spin such as «توانایی کار تحت فشار». If the employer names nothing, leave the section out.
+One or two plain sentences, only from the employer (the only person doing this work, a small budget, busy seasons, night shifts): the fact and what helps with it; never drafted or spun («توانایی کار تحت فشار»); nothing named, nothing written.
 
-`NOTE` Basis: realistic job previews (talks, booklets or videos showing good and bad sides, often given after hiring, not job ads) have a very modest effect on staying and performance, mostly because the employer looks more honest, and they make the organisation less attractive (meta-analysis of 52 studies, about 17,000 people, 2011; `research`, not studied in Iran). Applying this to an ad is expert judgement. Honesty is the reason, not a promised gain.
+`NOTE` Realistic job previews have a very modest effect on staying and performance (meta-analysis of 52 studies, 2011; `research`, not studied in Iran). Honesty is the reason, not a promised gain.
 
 ## The application step
 
-A resume plus one of these two:
+Under «ارسال رزومه»: «رزومه‌تان را به [تکمیل شود: راه ارسال رزومه] بفرستید.» (no resume wanted: «نحوه درخواست», with their way to apply). Contact and deadline only from the employer. Ask for a resume plus one drafted item, with the marker: one piece of past work with two or three lines on their own part (numbers may be hidden), or two or three short written questions on past work or an invented case.
 
-1. One piece of past work (a campaign report, a post, an article) with two or three lines on the applicant's own part in it. Numbers they cannot share may be hidden.
-2. Two or three short written questions about their past work or an invented case.
+- No written task where writing is not part of the work (many hands-on jobs): a resume or a short call is enough.
+- `BLOCK` Never ask for new work the company could use (its own accounts, files or customers); use an invented case. If the employer insists, write it, with one cost line: «کسانی که کار خوبی دارند، برای کار رایگان وقت نمی‌گذارند.»
+- A task's time in minutes («حدود ۱۵ دقیقه وقت می‌گیرد»), under about 30 (one UK guide, CharityJob 2022, advises paying for anything substantial; `research`, medium).
+- Never ask applicants for money or add a photo request (it invites judging looks); the employer's own: written, one cost line. Next steps and dates only if they said them.
 
-- `BLOCK` Never write a request for new work the company could use: a plan for its real account, a calendar for its page, an audit of its site. Offer the same test on an invented case instead. If the employer insists, they can add it by hand.
-- Any small task is stated in minutes in the ad, such as «حدود ۱۵ دقیقه وقت می‌گیرد», and stays under about 30 minutes. One UK practitioner guide (CharityJob, 2022) advises paying for anything substantial (`research`, medium: one guide). The 30-minute limit is expert judgement.
-- Never ask applicants for money. Do not ask for a photo: it invites judging looks (check 11).
-- Say what happens next and by when, if the employer knows.
+- ننویسید: «یک برنامه کامل برای [کاری که خودتان نام بردید] در شرکت ما بنویسید و همراه رزومه بفرستید.»
+- بنویسید: «فرض کنید [عددی که خودتان نام بردید] ظرف دو هفته ناگهان بدتر شده است. اول چه چیزهایی را بررسی می‌کنید؟ (حدود ۱۰ دقیقه) [پیشنهاد من، هنوز تأیید نشده]»
 
-- ننویسید: «یک برنامه کامل تبلیغات برای برند ما بنویسید و همراه رزومه بفرستید.»
-- بنویسید: «اگر CPA (هزینه تبلیغ برای هر سفارش) یک کمپین در دو هفته دو برابر شود، اول چه چیزهایی را بررسی می‌کنید؟ (حدود ۱۰ دقیقه)»
+## The closing line
+
+Optional, one or two sentences after «ارسال رزومه» (or «نحوه درخواست»), only when true; drafted: the marker; the ad's register. Half the ads have none (19 of 38, 20 December 2026 study).
+
+1. **A warm "if you" line** on the fit already in the ad: «اگر [کاری که خودتان نام بردید] را دوست دارید، منتظر رزومه‌تان هستیم.»
+2. **A values line,** in the employer's words: «برای ما [چیزی که خودتان گفتید] از [مدرک یا عنوان شغلی] مهم‌تر است.»
+3. **What they will learn or build,** tied to a real way of learning or the employer's facts. Before «اینجا همیشه یاد می‌گیرید» or the like, ask once: «اینجا دقیقاً چه چیزی یاد می‌گیرند و چطور؟ مثلاً جلسه هفتگی با مدیر، بودجه آموزش یا پروژه‌ای مشخص.» Then write that way; a slogan they keep stays beside it. No way to name, and they still want the line: write it in their words in that same reply, with one cost line; never hold it a second time or put a line of yours in its place.
+4. **Reassurance,** only when the ad has pluses: «لازم نیست همه موارد امتیازی را داشته باشید.»
+5. **Hiring steps or a process note,** as the employer said them (a response time, the deadline, the best channel, whether everyone gets a reply): «رزومه‌ها را تا [زمانی که خودتان گفتید] می‌خوانیم و تا [مدتی که خودتان گفتید] جواب می‌دهیم.»
+
+Kinds 1 and 4 add no fact: you may draft them, with the marker. Kinds 2, 3 and 5 are promises: only when asked or in their material. Never a hype question («آماده‌اید ...؟») or the job site's apply sentence (Banned phrases).
+
+## An English ad
+
+The same rules; sections: Output format, "The English ad"; voice: Region Iran.

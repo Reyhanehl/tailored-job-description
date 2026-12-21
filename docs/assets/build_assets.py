@@ -1,4 +1,6 @@
 # -*- coding: utf-8 -*-
+# SPDX-License-Identifier: MIT
+# Copyright (c) 2026 Reyhaneh Laam
 """Generate the README graphics of Tailored Job Description.
 
 Writes into this folder:
@@ -98,7 +100,7 @@ BADGES = [
     ("License", "CC BY 4.0", "license", ("#57606a", "#aeb8c2")),
     ("Chat", "Persian or English", "languages", ("#0f766e", "#5eead4")),
     ("Runs in", "Your own AI chat", "works", ("#7c5cd6", "#b7a4f2")),
-    ("Status", "v0.1.0 draft", "status", ("#b45309", "#fbbf24")),
+    ("Status", "v0.2.0 draft", "status", ("#b45309", "#fbbf24")),
     ("Setup", "No API key, no install", "setup", ("#c2703d", "#e0a175")),
 ]
 BADGE_THEMES = {

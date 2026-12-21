@@ -1,90 +1,108 @@
 # Region Iran
 
-How the ad's Persian should read, how to write money, numbers and dates, how the ad goes onto Iranian job sites, and the military service sentence. Read at the Write step.
+Read at Write. Writing rules are `expert judgement`; market counts: Field pack: marketing and growth, "Evidence: 64 marketing ads", and the wider study of 20 December 2026 (Ad frameworks, first lines).
 
 ## Register
 
-The ad should read as if an articulate Iranian manager wrote it in Persian, not as a translation or an office letter, because stiff Persian tells applicants nobody thought hard about this job. (Basis for the writing rules: expert judgement.)
+Write as an articulate Iranian manager would, not as a translation or an office letter. Warm and polite: the company is «ما»; never «متقاضیان محترم»، «این شرکت» or «اینجانب». Two registers (a third only for a careers-page ad); the one chosen holds from the ad's first line to its last:
 
-- One register throughout: plain written Persian, polite and direct.
-- The applicant is «شما», the company is «ما». Not «متقاضیان محترم»، «این شرکت» or «اینجانب».
-- No spoken shorthand in the ad («یه»، «می‌خوایم»، «رو»). In our trial runs, AI models without guidance slipped into it. Your messages to the employer can be warmer; the ad stays written.
-- No emoji, exclamation marks or decorative symbols.
+1. **Written Persian with «شما» (the default).** No spoken forms («یه»، «می‌خوایم»، «رو»).
+2. **Spoken Persian** («یه»، «می‌شه»، «رو»), with «شما», or «تو» if the employer chooses it. Warm Iranian ads use it across tech, fintech, media, agencies and online shops, not only youth brands (20 December 2026 study; `research`, moderate). Use it when the employer asks, or when their own intro or old ad is spoken. Standard spoken spellings with half-spaces («می‌شه», not «میشه»); no slang.
+3. **Written Persian with «تو»,** only for a careers-page ad the employer chose (Output format, "On the employer's own careers page"): written forms throughout, «تو» throughout («رزومه‌ات را بفرست»).
+
+- `WARN` Never mix in one ad: «تو» with «شما», or spoken forms with written ones. Headings and the military line stay as they are; a fixed sentence keeps its words in the chosen register («این نقش ترکیبیه.»). Your messages to the employer may be warmer.
+- Prose, not bullet stacks, in the ad and the chat (Output format, "The reply"). Must-haves are full sentences, task bullets full action phrases, never a bare keyword (Ad frameworks, "Tasks").
+- No emoji, exclamation marks or decorative symbols. Words you never write yourself: Banned phrases, "Words the tool never writes on its own".
+
+- ننویسید: «این شرکت جهت تکمیل کادر خود از متقاضیان واجد شرایط دعوت به همکاری می‌نماید.»
+- بنویسید: «ما یک شرکت پخش مواد غذایی در مشهد هستیم. دنبال کسی هستیم که حساب‌های شرکت را مرتب نگه دارد.»
+- بنویسید (spoken): «ما یه شرکت پخش مواد غذایی توی مشهدیم. دنبال کسی هستیم که حساب‌های شرکت رو مرتب نگه داره.»
+- ننویسید (mixed): «اگه حساب‌ها رو مرتب نگه می‌داری، رزومه‌تان را بفرستید.»
 
 ## Sentences
 
-- Everyday verbs, active voice: «اجرا می‌کنید»، «می‌نویسید»، «گزارش می‌دهید». Not noun stacks such as «تدوین، پیاده‌سازی و پایش».
-- One idea per sentence, one task per line. Point first, detail after; do not copy English order («... که شامل ... می‌باشد»).
-- No ezafe chain longer than three nouns. Break it with a verb.
-  - ننویسید: «مسئولیت مدیریت کمپین‌های تبلیغات آنلاین محصولات شرکت»
-  - بنویسید: «کمپین‌های تبلیغ آنلاین محصولات ما را اجرا می‌کنید.»
-- Office language goes out: «می‌باشد» becomes «است»، «ارسال نمایید» becomes «بفرستید»، «جهت» and «در راستای» become «برای»، «کلیه» becomes «همه»، «مربوطه» and «مذکور» become the thing's own name.
+- Everyday verbs, active voice: «اجرا می‌کنید»، «می‌نویسید»، «گزارش می‌دهید».
+- One idea per sentence, the point first. Do not copy English order («... که شامل ... می‌باشد»).
+- One tense per sentence (Banned phrases, "One tense per sentence").
+- **Tense in results.** A result with a deadline («تا پایان ماه ...») takes the perfect, never the simple present.
+  - ننویسید: «تا پایان [مهلتی که خودتان گفتید]، [کاری که خودتان نام بردید] را راه می‌اندازید.»
+  - بنویسید: «تا پایان [مهلتی که خودتان گفتید]، [کاری که خودتان نام بردید] را راه انداخته باشید.»
+- No ezafe chain longer than three nouns; break it with a verb, «برای», or a second line.
+  - ننویسید: «مسئولیت پیگیری سفارش‌های مشتریان عمده شرکت»
+  - بنویسید: «پیگیری سفارش‌های مشتری‌های عمده» (task) or «سفارش‌های مشتری‌های عمده را پیگیری می‌کنید.» (sentence)
+- Office words out: «می‌باشد» to «است»، «ارسال نمایید» to «بفرستید»، «جهت» and «در راستای» to «برای»، «کلیه» to «همه»، «مربوطه» and «مذکور» to the thing's own name.
 
 ## Spelling
 
-- Half-space (ZWNJ, U+200C) in prefixes, suffixes and compounds: «می‌کنید»، «نمی‌دهیم»، «کمپین‌ها»، «کسب‌وکار». A full space there looks careless.
-- Persian «ی» and «ک», not the Arabic forms that copied text brings in.
+- Half-space (ZWNJ, U+200C) in prefixes, suffixes and compounds: «می‌کنید»، «نمی‌دهیم»، «کسب‌وکار».
+- Persian «ی» and «ک», not the Arabic forms pasted text brings in.
 - Persian punctuation «،» «؛» «؟» and «» for quotes. No kasra on the ezafe.
 
 ## Numbers, money and dates
 
-- Persian digits (۰ to ۹) everywhere in the ad, hours and money included. Decimal mark «٫»: «۱۶٫۶ میلیون تومان».
-- Money in toman, never rial, never both, no shorthand such as «م» or «M».
-- Pay always carries «در ماه» and net or gross: «۳۰ تا ۳۵ میلیون تومان در ماه، خالص». A budget too: «۴۰ میلیون تومان در ماه». Every figure comes from the employer (SKILL.md, hard lines).
-- `ASK` A pay or budget figure given with no unit (such as «۲۵ میلیون»): ask toman or rial before it goes in the ad. Never assume toman.
+- Persian digits everywhere in a Persian ad; decimal mark «٫»: «۱۶٫۶ میلیون تومان».
+- Money in toman only: never rial, never both, no «م» or «M».
+- Pay carries «در ماه» (a budget too), never «خالص» or «ناخالص», every figure from the employer; forms: Output format, «شرایط همکاری». A range is normal, not radical (Knowledge: evidence, "Pay in the ad").
+- A range you suggest from a salary reference (SKILL.md, "Budget check") stays in the reply, with its source and date, until the employer takes it.
+- A monthly «... میلیون» is toman: write «۲۵ میلیون تومان در ماه», no question. `ASK` Only a bare figure: toman or rial? Keep the number; blank only its unit.
 - Ranges with «تا», never a dash: «۹ تا ۱۷:۳۰»، «شنبه تا چهارشنبه». Time with its unit: «۴۰ ساعت در هفته».
-- Jalali dates with the month name: «۱۵ دی ۱۴۰۵». Gregorian dates only in brackets in an English conversation, never in the ad.
+- Jalali dates with the month name: «۱۵ دی ۱۴۰۵». Gregorian only in brackets, in English, never in a Persian ad.
 
-## English marketing terms
+## English terms in a Persian ad
 
-- Keep in English what Iranian marketers say in English: CRM, CAC, ROAS, LTV, Retention, Churn, A/B. Write in Persian script what Iranian ads already write that way: سئو، کمپین، برند، اینفلوئنسر، کپشن، استوری، پرفورمنس مارکتینگ.
-- Gloss each English term once, at first use, in brackets and plain Persian. Never again later in the ad.
-
-| Term | Gloss at first use |
-|---|---|
-| CAC | هزینه جذب هر مشتری تازه |
-| ROAS | فروشی که در برابر هر تومان خرج تبلیغ به دست می‌آید |
-| LTV | ارزش کل خریدهای یک مشتری در مدتی که مشتری ما می‌ماند |
-| Retention | نگهداشت مشتری، یعنی اینکه مشتری برگردد و باز هم بخرد |
-| Churn | ریزش، یعنی مشتری‌هایی که دیگر برنمی‌گردند |
-| CRM | این‌جا یعنی پیامک، ایمیل و پیام‌های دیگر برای برگشت و خرید دوباره مشتری، نه پشتیبانی |
-| آزمایش A/B | مقایسه دو نسخه از یک پیام یا صفحه روی دو گروه مخاطب |
-
-- Too much English: more than two English terms in one sentence, or more than about 40 percent of its words. Fix it with Persian sentence structure, not by forcing a Persian word for the term. A sentence that needs five terms usually hides five tasks: a scope problem (Knowledge: roles and levels), not a language one.
-  - ننویسید: «پایش CAC، ROAS، LTV و Churn و ارائه Report در Dashboard»
-  - بنویسید: «هر هفته گزارش می‌دهید که CAC (هزینه جذب هر مشتری تازه) در هر کانال چقدر بوده است.»
-- No Persian suffix glued to Latin letters: «ابزار CRM»، not «CRMها». Title and headings in Persian.
+- Standard field terms (tool, software and metric names specialists use) stay in Latin script with no Persian gloss: Excel, KPI, CRM. Persian ads almost never gloss them. Loanwords Persian has taken in stay in Persian script. A field pack lists its field's terms.
+- The title alone uses the spelling job sites search for; inside the ad the Latin term returns.
+- `ASK` A term that means different work in different companies: ask, then write the work in the task, never a bracket after the term.
+- Too much English: more than two terms in a line, or about 40 percent of its words. Fix it with Persian structure; five terms in one line usually hide five tasks (Knowledge: roles and levels).
+  - ننویسید: «تهیه Report و Dashboard از KPI در Excel»
+  - بنویسید: «گزارش ماهانه KPI در Excel»
+- No Persian suffix on Latin letters: «ابزار CRM», not «CRMها». Title and headings in Persian.
 
 ## «روابط عمومی بالا»
 
-`ASK` In Iranian ads this means "good with people": easy to talk to, at ease with customers and strangers. It is not a public relations job (news, media, events), which official classifications treat as a job of its own. (Basis: expert judgement for the everyday meaning; official definition for the separate job.) Ask once:
+`ASK` In Iranian ads this means "good with people", not a public relations job (news, media, events), which official classifications treat as a separate job. Ask once:
 
-«منظورتان از روابط عمومی بالا کدام کار است: صحبت با مشتری، مذاکره با اینفلوئنسر یا شریک تجاری، یا هماهنگی با تیم‌های دیگر؟ حدوداً هفته‌ای چند ساعت؟»
+«منظورتان از «روابط عمومی بالا» کدام کار است؟ صحبت با مشتری، مذاکره با شریک تجاری، یا هماهنگی با تیم‌های دیگر؟ هفته‌ای حدوداً چند ساعت؟»
 
-Then write the work, never the phrase: as a task («هر ماه با [تکمیل شود: چند] اینفلوئنسر برای همکاری مذاکره می‌کنید.») or as past work («قبلاً دست‌کم با یک اینفلوئنسر یا کسب‌وکار دیگر برای همکاری مذاکره کرده باشید.»). If the answer is mostly selling to or answering customers, the check note line on selling and customer work applies. If they really mean a PR job, use the PR card in Knowledge: roles and levels.
-
-## Job sites (verify on the live site)
-
-`NOTE` You cannot see the site's form, and forms change. Never name a field you have not been shown. Tell the employer to match the live form to the ad, part by part:
-
-- **Title:** the ad title only. No company name, «فوری», gender or second job.
-- **City:** one city per ad; in a large city, the area too. For remote work, say where the person may live.
-- **Category:** the main job's category; sales or support if that work fills most of the week.
-- **Contract type:** the same as the ad's conditions.
-- **Pay:** the same figure as the text. If the form offers only preset ranges, pick the one containing the employer's figure and keep the exact figure in the text. If pay is given at the first contact, form and text say so alike.
-- **Description and requirements:** if split, the role, tasks and conditions go in the description, the must-haves and pluses in the requirements, in the ad's own words.
-- **Gender, age, marital status or military service choices,** if the form has them: left open unless the ad itself carries that line (SKILL.md, hard lines).
-- If the box drops bold and headings, keep each heading on its own line (the reference Output format).
-
-| Site | What we checked on 25 Azar 1405 |
-|---|---|
-| Jobvision (جاب‌ویژن) | General terms: one ad announces one job title in one city. Employer guides: tasks that do not match the title are a common mistake; in a big city such as Tehran the district matters to many applicants. |
-| Jobinja (جابینجا)، IranTalent (ایران‌تلنت)، e-Estekhdam (ای‌استخدام)، Karboom (کاربوم) | Nothing checked on their ad forms. Use the parts above. e-Estekhdam is not IranEstekhdam (ایران‌استخدام), whose rules ask for job titles known in the market. |
+Then write the work, never the phrase, as a task or as past work: «قبلاً خودتان دست‌کم یک بار با [کسی که خودتان نام بردید] برای همکاری مذاکره کرده باشید.» Mostly selling or answering customers: the check note line on that work applies. A real PR job: the field pack's card.
 
 ## Military service
 
-`WARN` Only when the employer asks for it (the check note line on military service). Then use exactly this sentence, on its own line in the conditions:
+`WARN` The ad line, its exact form and why never a card: check 12 and Knowledge: fairness and service, which also holds the reminder. In an English chat the reminder is this instead, never both: "Our reading of article 63 bis of Iran's Public Conscription Law, not yet checked by a lawyer: employing a man who is absent from military service can bring a penalty, even in a private company. Check male candidates' service status before hiring."
+- Never promise amriyeh. Amriyeh, temporary exemptions, deferrals and other unclear cases: Knowledge: fairness and service. Quote no fine in toman.
 
-«برای آقایان: وضعیت خدمت سربازی باید از نظر قانونی مشخص باشد.»
+## English ad for the Iranian market
 
-- Never promise amriyeh. The exemption point, the amriyeh line (`ASK` only if the employer says the company is an approved host), the basis (law: Public Conscription Law, articles 62 and 63 bis, checked 25 Azar 1405) and the unclear cases are in Knowledge: fairness and service. Use its wording exactly.
+Only when the employer asks for English: a separate style from the same facts, never a translation; the conversation stays in the employer's language. Headings, their order and the working-terms lines: Output format, "The English ad".
+
+- Voice: "we" and "you", contractions, short sentences, concrete nouns; verb-first task bullets, such as "Record [the documents you named] in [the software you named]." In your own wording, nothing from Banned phrases, "English", never "young" or an unverifiable superlative ("the best", "leading", "the biggest"); a new company gives its founding year if the employer gave it.
+- Facts stay Iranian: pay in million toman a month (never net or gross, rial, "M" or dollars); the city with the work mode; days and hours as given, with the weekly total. The same legal floor and flow; warnings in the reply, in the conversation language.
+- Latin digits; ranges with "to"; Jalali dates with the Gregorian in brackets: "15 Dey 1405 (5 January 2027)". Field terms as specialists write them, no gloss.
+- If the work needs Persian writing, say so under What you'll bring. If the person writes to customers, ask once whether they also write the Persian messages (Intake, "Open items"); if so, say that too.
+- About 300 to 450 words.
+
+## English chats
+
+- Everything outside the ad is in the conversation language only, never with a copy in the other language; English fixed lines: Output format. Blanks and markers follow the ad's language.
+
+## Job sites (verify on the live site)
+
+`NOTE` You cannot see the form, and forms change: never name a field you have not been shown. Tell the employer to match the live form to the ad:
+
+- **Title:** the ad title only: no company name, «فوری», personal condition, second job or bracketed level tag such as «(سطح کارشناس)».
+- **City:** one per ad, with the area in a large city; remote: where the person may live; never a preferred home city.
+- **Category:** the main job's; sales or support if that work fills most of the week.
+- **Contract type:** as in «شرایط همکاری».
+- **Pay:** the text's figure; with preset ranges, the one holding the figure or floor, the exact figure kept in the text. «توافقی» only if the employer chose pay at the first contact, as the text says.
+- **Description and requirements:** if split, «شرایط احراز» with its pluses sentence in the requirements, the rest in the description; a pluses field, if any, takes the pluses; a company box, the intro.
+- **The site's own lines:** never yours (Banned phrases).
+- **Gender, age or marital status choices:** as in the ad (check 11), otherwise "no preference" or open.
+- **Military service:** open unless the ad has the line; then the option that accepts exemption, never "must be completed".
+- A box that drops bold and headings: each heading on its own line (Output format).
+
+| Site | What we checked on 25 Azar 1405 |
+|---|---|
+| Jobvision (جاب‌ویژن) | General terms: one ad, one job title, one city. Employer guides: tasks that do not match the title are a common mistake; in Tehran the district matters to many applicants. |
+| Jobinja (جابینجا)، IranTalent (ایران‌تلنت)، e-Estekhdam (ای‌استخدام)، Karboom (کاربوم) | Nothing checked on their forms. e-Estekhdam is not IranEstekhdam (ایران‌استخدام), whose rules ask for job titles known in the market. |
+
+Published ads on 29 Azar 1405: Jobvision shows «روز و ساعت کاری»، «سفرهای کاری»، «مزایا و تسهیلات»، «سن» and «جنسیت» beside the text, with similar ads, some with pay; Karboom shows «نوع همکاری»، «گروه شغلی»، «رشته تحصیلی»، «مقطع تحصیلی»، «جنسیت» and «بازه سنی», pay in the header (mostly «توافقی»), no years or military field. Ad text that repeats a field must say the same (two ads read did not).

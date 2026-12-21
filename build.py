@@ -1,4 +1,6 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: MIT
+# Copyright (c) 2026 Reyhaneh Laam
 """
 build.py, Tailored Job Description builder.
 
@@ -9,7 +11,8 @@ The skill folder is the single source of truth:
 This script generates everything else from it, so no copy is ever edited by hand:
     prompts/full.md        the whole tool as one file, for any AI chat
     prompts/quick-fix.md   only the quick fix path (edit report on an existing ad)
-    prompts/lite.md        the core rules only, for small models and one-message use
+    prompts/lite.md        the core rules only (SKILL.md, the knowledge files and the field packs), for small models
+                           and one-message use; never the market check
     dist/tailored-job-description.zip   the skill folder, ready to upload as a skill
 
 USAGE
@@ -22,6 +25,7 @@ Standard library only. Run it with: python -I -X utf8 build.py
 
 import io
 import re
+import subprocess
 import sys
 import zipfile
 from pathlib import Path
@@ -49,6 +53,8 @@ REFERENCE_NAMES = {
     "knowledge-iran-labour-floor.md": "Knowledge: Iran labour floor",
     "knowledge-fairness-and-service.md": "Knowledge: fairness and service",
     "knowledge-evidence.md": "Knowledge: evidence",
+    "field-marketing-growth.md": "Field pack: marketing and growth",
+    "market-check.md": "Market check",
 }
 
 KNOWLEDGE = [
@@ -58,29 +64,45 @@ KNOWLEDGE = [
     "knowledge-evidence.md",
 ]
 
+# Field packs: one file per field, named field-*.md, with the H1 "# Field pack: ...". They add knowledge, never
+# hard lines (no BLOCK tag, checked below). Full and quick fix carry every pack; lite carries each pack's core block.
+FIELD_PACKS = [
+    "field-marketing-growth.md",
+]
+PACK_CORE_LIMIT = 900  # characters in a pack's one core block, so a new pack cannot crowd the lite file
+
+# The optional search of similar ads needs web access: full.md and the skill only, never quick fix or lite.
+MARKET_CHECK = "market-check.md"
+
 RECIPES = {
     "full.md": {
         "title": "Tailored Job Description: full",
-        "use": "Write a new marketing job ad with a short interview, or fix an existing one. Covers every step.",
+        "use": ("Write a new job ad for any job with a short interview, or fix an existing one. Covers every step. "
+                "Deepest on marketing and growth jobs."),
         "refs": ["intake.md", "interview.md", "ad-frameworks.md", "output-format.md", "region-iran.md",
-                 "banned-phrases.md", "promise-audit.md", "quick-fix.md", "company-profile.md"] + KNOWLEDGE,
+                 "banned-phrases.md", "promise-audit.md", "quick-fix.md", "company-profile.md"] + KNOWLEDGE
+                + FIELD_PACKS + [MARKET_CHECK],
         "path_note": "",
     },
     "quick-fix.md": {
         "title": "Tailored Job Description: quick fix",
         "use": "You already have an ad and want a fast edit report and a cleaner version. No interview.",
         "refs": ["intake.md", "quick-fix.md", "ad-frameworks.md", "output-format.md", "region-iran.md",
-                 "banned-phrases.md", "promise-audit.md"] + KNOWLEDGE,
+                 "banned-phrases.md", "promise-audit.md"] + KNOWLEDGE + FIELD_PACKS,
         "path_note": ("This file contains only the quick fix path. At the step Depth, go straight to the quick fix. "
                       "The references Interview and Company profile are not included: if the employer wants a full build "
-                      "with an interview, say that the file full.md does that, and continue with the quick fix if they prefer."),
+                      "with an interview, say that the file full.md does that, and continue with the quick fix if they prefer. "
+                      "The reference Market check is not included either: never offer a search of similar ads, "
+                      "and never say you searched."),
     },
 }
 
-DASHES = re.compile("[‒–—―]")
+DASHES = re.compile("[\u2012\u2013\u2014\u2015]")  # figure, en, em and horizontal-bar dashes, written as escapes so this file passes its own check
+SKIP_SUFFIXES = {".png", ".zip", ".pyc"}  # binary files the text checks skip
 FORBIDDEN_FILE = ROOT / "private" / "forbidden-names.txt"  # git-ignored, one name per line
 CORE = re.compile(r"<!--\s*core\s*-->(.*?)<!--\s*/core\s*-->", re.DOTALL)
-LITE_TARGET, LITE_LIMIT = 13500, 14000  # 8,000 then 12,000 earlier on 2026-12-16; raised after two test rounds showed small models need the legal floor in full
+BLOCK_TAG = re.compile(r"\bBLOCK\b")  # the hard-line tag, with or without backticks; field packs may not use it
+LITE_TARGET, LITE_LIMIT = 15500, 16000  # 15,500 after her run-2 feedback (general standard for any job plus the marketing pack core); before that: 8,000, 12,000, then 13,500 in 0.1.0 (small models need the legal floor in full); 14,500 in 0.2.0 (round 4: small models need the Persian tense, label and title rules in the core)
 
 
 def read(path):
@@ -148,14 +170,14 @@ def build_prompt(fname, recipe, ver):
 
 def build_lite(ver):
     blocks = []
-    for path in [SKILL_DIR / "SKILL.md"] + [REFS / k for k in KNOWLEDGE]:
+    for path in [SKILL_DIR / "SKILL.md"] + [REFS / k for k in KNOWLEDGE + FIELD_PACKS]:  # never MARKET_CHECK
         for block in CORE.findall(read(path)):
             blocks.append(block.strip())
     body = "\n\n".join(blocks) + "\n"
     head = header("Tailored Job Description: lite",
                   "The core rules in one short file, for small or free AI models and quick use.", ver)
-    head += ("This is the short version. There is no separate reference to read: use what is written here. "
-             "Ask missing facts in short groups; when the employer asks for the ad, write it with blanks.\n\n---\n\n")
+    head += ("This is the short version: use only what is written here. "
+             "It has no market search: never offer one, never say you searched.\n\n---\n\n")
     return head + body
 
 
@@ -177,6 +199,21 @@ def outputs():
     out[PROMPTS / "lite.md"] = build_lite(ver).encode("utf-8")
     out[DIST / f"{NAME}.zip"] = build_zip()
     return out
+
+
+def public_text_files():
+    """Every file that would be published (git's tracked and new files, minus ignored ones), without binaries.
+    Without git, walk the folder and leave out .git, dist, private and __pycache__."""
+    try:
+        res = subprocess.run(["git", "-C", str(ROOT), "ls-files", "-z", "-co", "--exclude-standard"],
+                             capture_output=True, check=True)
+        rels = [r for r in res.stdout.decode("utf-8").split("\0") if r]
+    except (OSError, subprocess.CalledProcessError):
+        skip = {".git", "dist", "private", "__pycache__"}
+        rels = [p.relative_to(ROOT).as_posix() for p in ROOT.rglob("*")
+                if p.is_file() and not skip & set(p.relative_to(ROOT).parts)]
+    paths = [ROOT / r for r in sorted(set(rels))]
+    return [p for p in paths if p.is_file() and p.suffix.lower() not in SKIP_SUFFIXES]
 
 
 def checks(out):
@@ -206,20 +243,40 @@ def checks(out):
         rel = path.relative_to(ROOT)
         if text.count("<!-- core -->") != text.count("<!-- /core -->"):
             problems.append(f"{rel}: unbalanced core markers")
-        if "<!-- core -->" in text and path.name not in ["SKILL.md"] + KNOWLEDGE:
-            problems.append(f"{rel}: only SKILL.md and the knowledge files may carry core blocks")
+        if "<!-- core -->" in text and path.name not in ["SKILL.md"] + KNOWLEDGE + FIELD_PACKS:
+            problems.append(f"{rel}: only SKILL.md, the knowledge files and the field packs may carry core blocks")
+        if path.name.startswith("field-"):
+            if path.name not in FIELD_PACKS:
+                problems.append(f"{rel}: a field pack must be listed in FIELD_PACKS (and REFERENCE_NAMES)")
+            h1 = text.split("\n", 1)[0].strip()
+            if not h1.startswith("# Field pack: ") or h1[2:] != REFERENCE_NAMES.get(path.name):
+                problems.append(f"{rel}: the first line must be '# ' plus its REFERENCE_NAMES name, '# Field pack: ...'")
+            for n, line in enumerate(text.split("\n"), 1):
+                if BLOCK_TAG.search(line):
+                    problems.append(f"{rel}:{n}: a field pack may not carry a BLOCK tag (WARN or ASK only)")
+            cores = CORE.findall(text)
+            if len(cores) > 1:
+                problems.append(f"{rel}: a field pack has at most one core block")
+            elif cores and len(cores[0].strip()) > PACK_CORE_LIMIT:
+                problems.append(f"{rel}: core block is {len(cores[0].strip()):,} characters, over {PACK_CORE_LIMIT:,}")
         for n, line in enumerate(text.split("\n"), 1):
             if DASHES.search(line):
                 problems.append(f"{rel}:{n}: em or en dash")
             if FORBIDDEN and FORBIDDEN.search(line):
                 problems.append(f"{rel}:{n}: real company name")
-    for path in [ROOT / "README.md", ROOT / "README.en.md", ROOT / "prompts" / "README.md"]:
-        if path.exists():
-            for n, line in enumerate(read(path).split("\n"), 1):
-                if DASHES.search(line):
-                    problems.append(f"{path.relative_to(ROOT)}:{n}: em or en dash")
-                if FORBIDDEN and FORBIDDEN.search(line):
-                    problems.append(f"{path.relative_to(ROOT)}:{n}: real company name")
+    for path in public_text_files():
+        if path.is_relative_to(SKILL_DIR):
+            continue  # checked above
+        try:
+            text = read(path)
+        except UnicodeDecodeError:
+            continue
+        rel = path.relative_to(ROOT).as_posix()
+        for n, line in enumerate(text.split("\n"), 1):
+            if DASHES.search(line):
+                problems.append(f"{rel}:{n}: em or en dash")
+            if FORBIDDEN and FORBIDDEN.search(line):
+                problems.append(f"{rel}:{n}: real company name")
     lite = len(out[PROMPTS / "lite.md"].decode("utf-8"))
     if lite > LITE_LIMIT:
         problems.append(f"prompts/lite.md is {lite:,} characters, over the hard limit of {LITE_LIMIT:,}")
@@ -235,7 +292,7 @@ def main(argv):
     if "--list" in argv:
         for f, r in RECIPES.items():
             print(f"prompts/{f}: SKILL.md + " + ", ".join(r["refs"]))
-        print("prompts/lite.md: core blocks of SKILL.md and the knowledge files")
+        print("prompts/lite.md: core blocks of SKILL.md, " + ", ".join(KNOWLEDGE + FIELD_PACKS) + " (never " + MARKET_CHECK + ")")
         print(f"dist/{NAME}.zip: the skill folder")
         return 0
     out = outputs()

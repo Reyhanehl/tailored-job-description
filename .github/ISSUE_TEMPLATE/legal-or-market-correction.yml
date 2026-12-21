@@ -1,0 +1,66 @@
+name: "اصلاح یک نکته قانونی یا بازار کار / Correct a legal or market point"
+description: "ماده‌ای از قانون عوض شده، یا چیزی در بازار کار ایران جور دیگری است. / A law article changed, or something works differently in the Iranian job market."
+title: "[قانون یا بازار / Legal or market]: "
+labels: ["legal or market"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        نکته‌های قانونی این ابزار را هوش مصنوعی از نسخه‌های منتشرشده در اینترنت خوانده است و هنوز هیچ وکیلی بررسی‌شان نکرده است. اگر نکته‌ای اشتباه است یا قانونش عوض شده است، لطفاً بگویید و منبعش را هم بنویسید. این گفت‌وگو مشاوره حقوقی نیست.
+
+        The legal points in this tool were read by AI from published copies and no lawyer has checked them yet. If something is wrong or the law has changed, please tell us and give your source. This discussion is not legal advice.
+  - type: dropdown
+    id: kind
+    attributes:
+      label: "نوع نکته / Kind of point"
+      options:
+        - "قانون کار یا بیمه / Labour law or insurance"
+        - "حداقل دستمزد / Minimum wage"
+        - "خدمت سربازی / Military service"
+        - "ساعت کار، کار شیفتی یا شبانه / Working hours, shift or night work"
+        - "مجوز یا گواهی لازم برای یک شغل / A licence or certificate a job requires"
+        - "شرط‌های شخصی (سن، جنسیت، تأهل، ظاهر) / Personal conditions (age, gender, marital status, appearance)"
+        - "رسم بازار کار یا سایت‌های کاریابی / Job market practice or job boards"
+        - "دیگر / Other"
+    validations:
+      required: true
+  - type: textarea
+    id: where
+    attributes:
+      label: "کجای ابزار؟ / Where in the tool?"
+      description: "اسم فایل و جمله‌ای که اشتباه است، یا چیزی که ابزار در جواب نوشت. / The file name and the wrong sentence, or what the tool wrote in a reply."
+    validations:
+      required: true
+  - type: textarea
+    id: correct
+    attributes:
+      label: "درستش چیست؟ / What is correct?"
+    validations:
+      required: true
+  - type: textarea
+    id: source
+    attributes:
+      label: "منبع / Source"
+      description: "شماره ماده یا مصوبه، آدرس منبع و تاریخی که آن را خواندید. / The article or decision number, the source's address and the date you read it."
+    validations:
+      required: true
+  - type: dropdown
+    id: background
+    attributes:
+      label: "شما / You are"
+      description: "اختیاری. / Optional."
+      options:
+        - "وکیل یا مشاور حقوقی کار / A labour lawyer or legal adviser"
+        - "کارشناس منابع انسانی / An HR person"
+        - "کارفرما یا مدیر / An employer or manager"
+        - "کارجو / A job seeker"
+        - "دیگر / Other"
+    validations:
+      required: false
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: "حریم خصوصی / Privacy"
+      options:
+        - label: "این متن هیچ آگهی واقعی و هیچ اطلاعات واقعی از شرکت یا شخصی ندارد. / This contains no real company's ad or personal data."
+          required: true

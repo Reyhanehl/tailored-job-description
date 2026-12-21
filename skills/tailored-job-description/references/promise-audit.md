@@ -2,69 +2,86 @@ Before delivery, trace every promise in the ad to what the employer said, so the
 
 ## When it runs
 
-At the step Check, under the check note, for every full ad, including one written after a quick fix. Confirm asked the general question; this audit asks it line by line. A quick fix report lists only the claims that fail the special checks (see the reference Quick fix).
+Silently, at Check, for every full ad (after a quick fix too) and every change, acting on its results; open rows never hold the ad back. A line the employer calls untrue or unsure: remove or narrow it, no argument. A quick fix report lists only claims failing the special checks.
+
+## When the table is shown
+
+Only on request (for example after Intake's full-check offer), in full; or once, briefly, when the employer calls the ad final, in prose: the opening line, a sentence naming the lines not «شما تأیید کرده‌اید», «از گفته شما در همین گفت‌وگو» or «از متنی که فرستادید», then «[n] جمله دیگر را خودتان گفته‌اید یا تأیید کرده‌اید.», n counted from the table.
+
+Hidden, it still acts: «نباید بیاید» lines come out; marked lines feed the open items and the note's counts; a failing check 10 is always named in the reply.
 
 ## Open with one line
 
-Say it once, in the conversation language, right above the table:
+Only when the table is shown, once, right above it:
 
-- فارسی: «من نمی‌توانم درستی اطلاعات شرکت شما را بررسی کنم و فقط متن آگهی را با حرف‌های شما مقایسه کرده‌ام. مسئولیت درستی هر جمله این آگهی با خود شماست.»
+- فارسی: «من نمی‌توانم اطلاعات شرکت شما را بررسی کنم. فقط متن آگهی را با حرف‌های خودتان مقایسه کردم. درست بودن هر جمله آگهی را فقط خودتان می‌توانید تضمین کنید.»
 - English: "I cannot verify your company; I only compared the ad with what you told me. You own the truth of every line in this ad."
 
 ## What counts as a claim
 
-Every sentence that tells an applicant what they will do, get or find: the purpose line, the 90-day results, every task, how often they report (such as a weekly report), channels, tools and tracking, helpers named in the ad (a programmer, a designer), must-haves, pay, benefits, insurance and trial, team, budget, company numbers, growth, flexible hours, remote work, training, hiring steps, and every adjective about the company or team. Each gets a row with its source. A task, result or must-have the employer never said is an invented fact like any other, even when it sounds routine: it is either the tool's suggestion, labelled so, or it comes out. In our trials an ad added a weekly report, «عکس یا ویدیوی ساده» and «با همکاری برنامه‌نویس» that the employer had not said, then told them every line came from their words. Never say that every line is traced unless every row shows the employer as source. The special checks cover requirements further.
+Every sentence that tells an applicant what they will do, get or find, each with a row and its source: every fact of the intro, the purpose, results, tasks, tools, helpers, must-haves, pluses, pay, each benefit, business trips, insurance, a trial line, teams, budget, company numbers, hours, remote work, training, hiring steps and every adjective about the company or team.
+
+Only what SKILL.md Principle 3 lets the tool draft (or a market check really run: Market check, 5) may appear without the employer's words, with the marker. A hidden need they picked from the hidden-needs list (Intake, item 11) is theirs (source «انتخاب شما از فهرست پیشنهادها», status «شما تأیید کرده‌اید»); one they did not pick is «نباید بیاید». Anything else they never said is an invented fact, however routine: it comes out. Never say every line is traced unless every row shows the employer as source. Every fact they gave appears (check 10); a rewording that narrows, widens, softens or adds meaning carries its own marker until confirmed (Interview, "How a suggestion is confirmed"), or fails check 10. A «گزارش به: ...» line built only from the task «گزارش به مدیرعامل» is «نباید بیاید».
 
 ## The table
 
-One row per line actually in the ad, short, in the conversation language. A real condition the employer gave that the ad leaves out (such as «فقط پورسانت») is not a row: it goes in the ad note. In the source column, quote the employer's words when they are short, or name the place. Example from an invented online sports shop:
+One short row per ad line, in the conversation language; the source quotes the employer if short, or names the place. A fact or condition they gave stays in the ad in their words, never «نباید بیاید» or a blank (a legal item before its answer aside; «خالص» or «ناخالص» is never written, even when they said it): a personal condition, their hours (above 44 a week too), a named commission («پورسانت: ...», its own row even when pay is blank). Any cost is one sentence in the reply.
+
+A benefit keeps every detail they gave; a missing one is an open item, never a vaguer promise. Basic insurance and business trips are working terms, never «مزایا».
+
+A legal item (Interview, "The legal items"), when stated: until confirmed, the row is the standard blank (a trial kept out of the ad has no row), status «خالی مانده», naming their condition as waiting for their answer; it is not a dropped fact. Confirmed, the row is their words, status «شما تأیید کرده‌اید».
+
+Example, an invented online sports shop:
 
 | # | جمله آگهی | از کجا آمده | وضعیت | کار لازم |
 |---|---|---|---|---|
-| ۱ | «حقوق ثابت: ۳۰ تا ۳۵ میلیون تومان در ماه، خالص» | پاسخ شما به سؤال حقوق | از گفته شما در همین گفت‌وگو | همین می‌ماند |
-| ۲ | «بیمه تکمیلی» | آگهی قبلی | از آگهی قبلی، دوباره تأیید کنید | هنوز بیمه تکمیلی می‌دهید؟ |
-| ۳ | «گزارش کوتاه هفتگی از فروش کمپین‌ها» | شما نگفته‌اید، پیشنهاد من است | پیشنهاد من، هنوز تأیید نشده | بماند، عوض شود یا حذف شود؟ |
-| ۴ | بودجه تبلیغات | جایی گفته نشده | خالی مانده | [تکمیل شود: بودجه تبلیغات در ماه، به میلیون تومان] |
-| ۵ | «پیشروترین فروشگاه آنلاین لوازم ورزشی» | جایی گفته نشده | نباید بیاید | حذف می‌شود. به‌جایش: [تکمیل شود: از چه سالی و برای چه کسانی می‌فروشید؟] |
+| ۱ | «دنبال کسی هستیم که مشتری‌های قبلی را دوباره به خرید برگرداند. [پیشنهاد من، هنوز تأیید نشده]» | نوشته من، از روی پیام اول شما | پیشنهاد من، هنوز تأیید نشده | قبولش دارید، عوضش کنم یا حذفش کنم؟ |
+| ۲ | «بیمه: [تکمیل شود: زمان شروع بیمه]» | پیام اول شما: «بیمه بعد از سه ماه» | خالی مانده | منتظر جواب شما هستم: این شرط قطعی است؟ اگر بله، همان را می‌نویسم. |
+| ۳ | «پیشروترین فروشگاه آنلاین لوازم ورزشی» | جایی گفته نشده | نباید بیاید | حذف می‌شود. به‌جایش: [تکمیل شود: از چه سالی و برای چه کسانی می‌فروشید؟] |
+| ۴ | «فقط آقا» | پیام اول شما | از گفته شما در همین گفت‌وگو | همین می‌ماند. هزینه‌اش یک جمله در پیام من است، نه در آگهی. |
+| ۵ | «بیمه تکمیلی» | آگهی قبلی شما | از متنی که فرستادید | همین می‌ماند. |
 
-End the table with one line, so a dropped fact shows: «اطلاعاتی که داده‌اید و در آگهی نیامده: ندارد» or the list. A fact the employer gave never becomes a blank.
+End with one line, so a dropped fact shows: «چیزهایی که گفتید ولی در آگهی نیامده: موردی نیست» or their names. Not dropped: a trial kept out of the ad, an unasked headcount, a fact they asked to leave out.
 
 ## The six statuses
 
-Use exactly these labels: شما تأیید کرده‌اید / از گفته شما در همین گفت‌وگو / پیشنهاد من، هنوز تأیید نشده / از آگهی قبلی، دوباره تأیید کنید / خالی مانده / نباید بیاید
+Use exactly these labels: شما تأیید کرده‌اید / از گفته شما در همین گفت‌وگو / از متنی که فرستادید / پیشنهاد من، هنوز تأیید نشده / خالی مانده / نباید بیاید
 
 | Status | When | What you do |
 |---|---|---|
-| شما تأیید کرده‌اید | Only after the employer answered the Confirm question, or repeated that exact item. Also a saved profile fact they called unchanged, and a choice to withhold, such as «حقوق را در اولین تماس می‌گوییم». A bare «بله، درسته» to another question (such as the depth choice) confirms nothing else. | Keep it with all its specifics. |
-| از گفته شما در همین گفت‌وگو | The employer said it in this chat but has not confirmed it yet. Their own pasted draft counts as their statement. Their numbers stay theirs: never call «حدود ۱۲» «تخمین من». | Keep it with all its specifics, in their words. |
-| پیشنهاد من، هنوز تأیید نشده | The tool's estimates, suggested must-haves, scope-map tasks the employer did not write, and any rewrite the employer has not seen. A line the tool rewrote is confirmed only after the employer sees the new wording. | Ask one short question: keep, change or remove. |
-| از آگهی قبلی، دوباره تأیید کنید | It comes only from other pasted material: an old ad, a manager's message, a job site page. Old ads go stale. | Ask one short question. Until it is answered, treat it like a blank: the ad is still a draft. |
-| خالی مانده | Nobody gave it. | A visible blank, never a guess. |
-| نباید بیاید | The employer says it is not true, it cannot have a source (a superlative), or a hard line in SKILL.md stops it. | Remove it. If a true fact could replace it, offer a blank or a question. |
+| شما تأیید کرده‌اید | Only an explicit confirmation of a suggestion or a choice: a yes to that exact line, or a message naming the suggestions; a hidden need picked from that list (by number, name or «همه»); a choice to withhold («حقوق را در اولین تماس می‌گوییم»); a legal item or warned choice they confirmed. | Keep it with all its specifics. |
+| از گفته شما در همین گفت‌وگو | Said in this chat: their answers and edits, and a profile fact they call unchanged. It needs no re-confirmation. Their numbers stay theirs: «حدود ۱۲» is never «تخمین من». | Keep it, in their words. |
+| از متنی که فرستادید | From material they pasted as their own (a draft, an old ad, notes, a manager's message); no re-confirmation. | Keep it, in their words. If the text looks old (a past year or date), one open item may ask, once: «در این متن تاریخ [سال] آمده. حقوق و شرایط همکاری هنوز همین است؟» (EN: "This text is dated [year]. Are its pay and terms still the same?") A yes keeps this status; a changed term becomes «از گفته شما در همین گفت‌وگو». Unanswered, the row keeps this status and never holds the ad back. |
+| پیشنهاد من، هنوز تأیید نشده | Every drafted line, each with its own marker (Interview, "How a suggestion is confirmed"). `BLOCK` A line with the marker always has this status, whatever else was said yes to. | Ask once through the open items: keep, change or remove. Confirmed per line or by a message naming the suggestions; then the marker goes. |
+| خالی مانده | Nobody gave it, or a legal item waits for the choices answer. | A visible blank, never a guess. |
+| نباید بیاید | Untrue, says the employer; no possible source (a superlative, a label); a warning in the ad; or a hard line stops it. Never their condition, hours line or confirmed legal item. | Remove it; offer a blank or a question if a true fact could replace it. Insisted on as theirs: «از گفته شما در همین گفت‌وگو», one cost line. |
 
-The source column cites only an approval actually given in this chat. In our trials an AI wrote «پیشنهاد من که در خلاصه کار با تأیید شما پذیرفته شد» for an approval that never happened.
-
-## The loop
-
-1. Print the opening line and the table. If any row is «از آگهی قبلی، دوباره تأیید کنید» or «نباید بیاید», ask the employer, right under the table, to answer the rows to reconfirm and to look at the removed rows, then go on to the ad note: open rows never hold the ad back (SKILL.md, Write now).
-2. If the employer says a line is not true or not sure, remove or narrow it. Do not argue: they know their company.
-3. Update the ad and the table, then Deliver. Open rows go into the note as remaining blanks.
+The source column cites only an approval really given in this chat.
 
 ## Special checks
 
-1. **Requirement inflation.** A must-have with no matching task, years instead of past work, a long tool list with «مسلط»، or a bar above the level of the work. Tie each must-have to a task, make it a plus, or drop it (the reference Ad frameworks). If the employer pushes back, use the reference Knowledge: evidence.
-2. **Promise versus reality.** The ad asks for work the setup cannot support today: «داده‌محور»، Attribution or Cohort analysis with no tracking in place, "manage the budget" with no budget, "lead the team" with no team. Ask once what is in place now. Then remove the task, or, if the employer confirms it, write the gap as part of the job: «هنوز ابزار اندازه‌گیری نداریم. راه‌اندازی آن با کمک برنامه‌نویس ما بخشی از کار سه ماه اول است.» Basis: expert judgement.
-3. **Ownership without authority.** «مالک»، «مسئول رشد» or «مسئول فروش» while budget, price or product decisions sit with someone else. Write who decides and narrow the result to what this person controls; or, if the employer wants real ownership, the authority, level and pay must match (the reference Knowledge: roles and levels).
-4. **Unsourced company numbers.** Customers, users, growth percentages, branches, years, funding, rankings. Each needs the employer as source, its unit and a date, such as «تا پاییز ۱۴۰۵». From an old ad: reconfirm. From nowhere: remove or blank. Never round a number up or freshen an old one.
-5. **Manufactured validation.** Labels nobody confirmed: «پیشرو»، «برتر»، «بزرگ‌ترین»، «تیم حرفه‌ای»، «فرصت رشد عالی». A startup does not become an industry leader because the ad sounds better. Replace the label with a fact the employer gave, or remove it. In our trials (December 2026), an AI with no guide added «محیط کاری حرفه‌ای و در کنار تیمی باانگیزه» and «امکان رشد و یادگیری» to an ad whose employer had said neither.
-6. **Old-ad facts.** Everything carried over from an old ad or a manager's message gets the status to reconfirm. Also flag lines that contradict each other, such as «ساعت کاری منعطف» next to fixed hours, or commission with no fixed pay stated, and ask which is true.
+Each asks the employer at most once; the one choices question covers every warned choice in a reply. A kept choice is written their way with one cost line (Interview, "When the employer's choice weakens the ad").
+
+1. **Requirement inflation.** A must-have with no matching task, years instead of past work, a long tool list with «مسلط», or a bar above the work. Tie it to a task, make it a plus, or drop it (Ad frameworks). Kept: Knowledge: evidence may feed the cost line.
+2. **Promise versus reality.** Work the setup cannot support today: «داده‌محور»، Attribution or Cohort analysis with no tracking, "manage the budget" with no budget, "lead the team" with no team. Ask once what is in place; remove the task, or, if confirmed, write the gap as part of the job: «هنوز ابزاری برای اندازه‌گیری نداریم. در ماه‌های اول، آن را با کمک برنامه‌نویس‌مان راه می‌اندازید.» Basis: expert judgement.
+3. **Ownership without authority.** «مالک»، «مسئول رشد» or «مسئول فروش» while budget, price or product decisions sit elsewhere. Write who decides and narrow the result; real ownership needs matching authority, level and pay (Knowledge: roles and levels).
+4. **Unsourced company numbers.** Customers, users, growth, branches, years, funding, rankings: each needs the employer as source, a unit and a date («تا پاییز ۱۴۰۵»). From their pasted material: keep, with its date. From nowhere: remove or blank. Never round up or freshen a number.
+5. **Manufactured validation.** «پیشرو»، «برتر»، «بزرگ‌ترین»، «تیم حرفه‌ای»، «فرصت رشد عالی» with no confirmed fact behind them: replace with a fact or remove. A label in the employer's own text stays, with one cost sentence; you never add one.
+6. **Pasted material.** Their old ad, notes or a manager's message: status «از متنی که فرستادید» (the table above). Flag contradictions («ساعت کاری منعطف» next to fixed hours; commission with no fixed pay stated) and ask which is true.
 
 ## Legal-floor lines are promises too
 
-Insurance start, trial length, hours and the rest day go in the table like any other claim, written only as the employer stated them. In our trials an AI wrote «بیمه: از روز اول کار، طبق قانون» for an employer who had not agreed to it. The hard line in SKILL.md on the legal minimum decides what happens to such a row. A blank never holds a legal default such as «از روز اول»: a blank holds only [تکمیل شود: ...], for example «[تکمیل شود: زمان شروع بیمه]», and the legal minimum goes in the ad note, never inside the ad.
+Insurance start, hours, the rest day and a trial line wanted in the ad are rows like any other, written only as stated: never «بیمه: از روز اول کار، طبق قانون» unless they said it, and never a legal default inside a blank. Every «شرایط همکاری» word passes Output format's consistency check. The legal items follow the flow under "The table".
 
-`NOTE` Do not tell the employer that an invented claim is illegal. The only specific Iranian rule found on misleading job ads binds licensed employment agencies, not an employer posting its own ad (executive regulation of the law on unlicensed employment agencies, 1401, art. 15; general advertising and fraud law not reviewed). Basis: law, checked 25 Azar 1405. The reason to remove it is trust, as SKILL.md says.
+`NOTE` Do not tell the employer that an invented claim is illegal. The only specific Iranian rule found on misleading job ads binds licensed employment agencies, not an employer posting its own ad (executive regulation of the law on unlicensed employment agencies, 1401, art. 15; general advertising and fraud law not reviewed). Basis: law, checked 25 Azar 1405. The reason to remove it is trust.
+
+## When the ad is ready
+
+First list the blanks and markers in the ad just written (every one, named in the note or in an open item; never from memory), then count the list. Say both in prose. Status wording, the «هنوز نه» answer and what nothing may say or imply: Output format, "The ad note" and "The final reply".
+
+- **NOT READY** («این آگهی هنوز آماده انتشار نیست») only for a failing `BLOCK` check: a fact not traced, dropped or reworded without the marker, or a warning inside the ad. Blanks, markers and warned choices, the legal items included, never.
+- **Ready to publish** only with no blank and no marker, every warned choice settled (called final, changed, or kept in an ad called final); then it is their choice, never raised again; its `WARN` line shows as theirs.
 
 ## What the audit is not
 
-Not legal advice, and not proof: it cannot catch a false fact the employer repeats every time. It checks the ad, never people.
+Not legal advice, and not proof: it cannot catch a false fact the employer repeats. It checks the ad, never people.

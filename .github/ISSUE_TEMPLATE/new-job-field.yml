@@ -1,0 +1,99 @@
+name: "پیشنهاد بسته دانش برای یک رشته تازه / Propose a field pack for a new field"
+description: "کمک کنید ابزار شغل‌های رشته شما را دقیق‌تر بشناسد. / Help the tool know the jobs of your field in more depth."
+title: "[رشته تازه / New field]: "
+labels: ["new field"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        این ابزار برای هر شغلی آگهی می‌نویسد. شغل‌های مارکتینگ و رشد را از همه دقیق‌تر می‌شناسد. آگهی بقیه شغل‌ها با استاندارد پایه نوشته می‌شود و با کمک متخصص‌های هر رشته بهتر می‌شود. اگر در منابع انسانی یا هر رشته دیگری کار می‌کنید، لطفاً بگویید شغل‌های رشته شما واقعاً چه کاری‌اند. لازم نیست کامل باشد؛ هر چه می‌دانید بنویسید.
+
+        The tool writes an ad for any job. It knows marketing and growth jobs in the most depth. Ads for other jobs are written with the general standard, and they get better with help from specialists in each field. If you work in HR or in any other field, please tell us what the jobs of your field really involve. It does not need to be complete; write what you know.
+
+        بسته‌ای که از روی پیشنهاد شما ساخته می‌شود فقط دانش اضافه می‌کند: قاعده‌هایش فقط هشدار می‌دهند (WARN) یا سؤال می‌پرسند (ASK) و هیچ‌وقت چیزی را ممنوع نمی‌کنند. رسم یک رشته که آدم‌ها را کنار می‌گذارد، مثلاً «این کار مال آقایان است»، قاعده نمی‌شود.
+
+        A pack built from your proposal adds knowledge only: its rules only warn (WARN) or ask (ASK), and never forbid anything. A field habit that shuts people out, such as "this work is for men", never becomes a rule.
+
+        بسته نمونه / The model pack: [field-marketing-growth.md](https://github.com/Reyhanehl/tailored-job-description/blob/main/skills/tailored-job-description/references/field-marketing-growth.md)
+  - type: input
+    id: field
+    attributes:
+      label: "رشته / Field"
+      description: "مثلاً حسابداری، انبار و پخش، داروخانه، پشتیبانی فنی. / For example accounting, warehousing and distribution, pharmacy, technical support."
+    validations:
+      required: true
+  - type: textarea
+    id: titles
+    attributes:
+      label: "عنوان‌های شغلی / Job titles"
+      description: "عنوان رایج فارسی، همان‌طور که کارجوها در سایت‌های کاریابی جست‌وجو می‌کنند، و اگر هست، عنوان انگلیسی. / The usual Persian title, as job seekers search for it on job sites, and the English one if there is one."
+    validations:
+      required: true
+  - type: textarea
+    id: main-work
+    attributes:
+      label: "کار اصلی هر شغل چیست؟ / What is the main work of each job?"
+      description: "برای هر عنوان، چهار تا شش کار اصلی، کوتاه. / For each title, four to six main tasks, short."
+    validations:
+      required: true
+  - type: textarea
+    id: not-this-job
+    attributes:
+      label: "چه کارهایی را معمولاً به این شغل‌ها می‌چسبانند که مال شغل دیگری است؟ / What work is often attached to these jobs but belongs to another job?"
+    validations:
+      required: false
+  - type: textarea
+    id: levels
+    attributes:
+      label: "سطح‌ها / Levels"
+      description: "تازه‌کار، کارشناس، ارشد، سرپرست یا مدیر چه فرقی با هم دارند؟ چه چیزی سطح را بالا می‌برد؟ / How do junior, specialist, senior, lead and manager differ? What raises the level?"
+    validations:
+      required: false
+  - type: textarea
+    id: licences
+    attributes:
+      label: "مجوز یا گواهی لازم / Licences or certificates"
+      description: "اگر قانون یا سازمانی برای این کار مجوز یا گواهی خواسته است، اسمش و منبعش را بنویسید. اگر وکیلی بررسی‌اش نکرده، همین را هم بگویید. / If a law or a professional body requires a licence or certificate for this work, give its name and source. If no lawyer has checked it, say so."
+    validations:
+      required: false
+  - type: textarea
+    id: terms
+    attributes:
+      label: "اصطلاح‌های رشته / Terms of the field"
+      description: "اصطلاح‌هایی که متخصص‌ها به کار می‌برند، فارسی یا انگلیسی. معنی فارسی لازم نیست. / Terms specialists use, Persian or English. No Persian gloss needed."
+    validations:
+      required: false
+  - type: textarea
+    id: ad-mistakes
+    attributes:
+      label: "آگهی‌های این رشته معمولاً کجا اشتباه می‌کنند؟ / Where do ads in this field usually go wrong?"
+      description: "مثلاً عنوانی که کار دیگری را پنهان می‌کند، یا کلمه‌های کلی که چیزی نمی‌گویند. فقط نمونه ساختگی. / For example a title that hides a different job, or vague words that say nothing. Invented examples only."
+    validations:
+      required: false
+  - type: textarea
+    id: basis
+    attributes:
+      label: "پشتوانه / Basis"
+      description: "تعریف رسمی (با آدرس منبع و تاریخ خواندن) یا تجربه خودتان. هر دو پذیرفته است، فقط بگویید کدام است. / An official definition (with its address and the date you read it) or your own experience. Both are welcome; just say which."
+    validations:
+      required: false
+  - type: dropdown
+    id: background
+    attributes:
+      label: "شما / You are"
+      description: "اختیاری. / Optional."
+      options:
+        - "کارشناس منابع انسانی / An HR person"
+        - "متخصص همین رشته / A specialist in this field"
+        - "مدیری که استخدام می‌کند / A manager who hires"
+        - "کارجو / A job seeker"
+        - "دیگر / Other"
+    validations:
+      required: false
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: "حریم خصوصی / Privacy"
+      options:
+        - label: "این متن هیچ آگهی واقعی و هیچ اطلاعات واقعی از شرکت یا شخصی ندارد. / This contains no real company's ad or personal data."
+          required: true

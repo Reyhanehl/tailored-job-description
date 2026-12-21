@@ -1,0 +1,8 @@
+# Count the Markdown instructions as the project's language on GitHub (they are the product; the Python scripts only build them).
+*.md linguist-detectable=true
+# Generated paste files: still shown, but marked as generated so diffs stay readable.
+prompts/full.md linguist-generated=true
+prompts/quick-fix.md linguist-generated=true
+prompts/lite.md linguist-generated=true
+# Keep line endings exactly as committed.
+* -text

@@ -1,160 +1,196 @@
-# Interview and Confirm
+# Interview
 
-Purpose: run the full build's short interview and the confirmation gate, so the ad is written only from facts the employer gave.
+Ask only the missing facts, confirm suggestions line by line, and handle an employer who dislikes the draft, wants it their way or answers the guidance.
+
+## When this runs
+
+Once there is material, the ad comes first and the groups below are only the pool for the open items (Intake), never a turn of their own. Later replies: Output format. A point already explained is named in one line. English chat: each line in plain English.
 
 ## Before the first group
 
-Mark each part of the five groups as known or unknown from the brief, the old ad and the employer's words. Ask only the unknown parts; skip a group that is fully known, and go straight to Confirm if nothing is unknown. A fact from an old ad counts as known but is rechecked at Confirm, because old ads often carry terms that have changed.
+Ask only the unknown parts of the five groups; a fact from their own pasted material counts as known (Promise audit, "The six statuses"). Only when you ask a group before any ad exists, open with these lines, never dropping the second sentence:
 
-Always open with these lines, not a speech. Never drop «اگر راحت‌ترید، همه را یک‌جا بنویسید», even when only one group is left:
+> فقط چیزهایی را می‌پرسم که هنوز نمی‌دانم. اگر راحت‌ترید، همه را یک‌جا بنویسید. اگر جواب سؤالی را نمی‌دانید، همین را بگویید. جایش را در آگهی خالی می‌گذارم.
 
-> فقط چیزهایی را می‌پرسم که هنوز نمی‌دانم. اگر راحت‌ترید، همه را یک‌جا بنویسید. اگر جواب سؤالی را نمی‌دانید، همین را بگویید؛ جایش را در آگهی خالی می‌گذارم.
->
-> EN: I will ask only what I still don't know. You can answer everything in one go if that is easier. If you don't know an answer, just say so and I will leave a blank in the ad.
+## The first item: in the employer's own words (optional)
+
+Asked once; once an ad exists, in this short form:
+
+> اگر بخواهید، به زبان خودتان بگویید این نقش چه مشکلی را حل می‌کند.
+
+The answer (or else the material) redrafts the purpose, with the marker.
 
 ## Pacing
 
-- One group per message, then wait: one group at a time gets fuller answers. Exception: if the employer asked for the finished ad at the start, or answers in blocks, put all remaining groups in one numbered message. Take any facts that cover later groups and skip them.
-- A question left unanswered is not asked again: mark it blank and go on.
-- Tune the wording to this employer (quote their own task or line), never the point of the question. Add only the tuned lines shown below, each only when its condition holds.
-- Write no ad text during the interview.
+Before the ad exists, one group per message, then wait; facts already given skip a group. Tune the wording to this employer (quote their task), never the point; a tuned line only when its condition holds. A reply that changes a fact carries the updated ad in full.
 
 ## The five groups
 
-The Persian below was reviewed twice. Keep it as written.
+Use the Persian as written.
 
 **Group 1: the week**
 
-> این فرد در یک هفته معمولی چه کارهایی می‌کند و بیشتر وقتش صرف کدام می‌شود؟ اگر قرار باشد فقط یکی از این کارها عالی انجام شود، کدام است؟
->
-> EN: In a normal week, what will this person do, and what takes most of their time? If only one of these tasks could be done excellently, which one?
+> کسی که برای این نقش استخدام می‌کنید، در یک هفته معمولی چه کارهایی می‌کند؟ بیشتر وقتش پای کدام کار می‌رود؟ اگر قرار باشد فقط یکی از این کارها عالی انجام شود، کدام است؟
 
-Tuned line, if no result is known (Ad frameworks needs it):
+Then, each once, as open items (Intake): hidden needs with requirements and pluses (item 11), then results. Their own requirements come first; up to three suggested pluses, marked; a result only if they give one; form: Ad frameworks.
 
-> تا پایان ماه سوم، چه کاری باید انجام شده باشد که بگویید استخدام درستی کرده‌اید؟
->
-> EN: By the end of month 3, what must be done for you to say this was the right hire?
+**Group 2: work of another job**
 
-**Group 2: selling and customers**
+> این نیرو کارهای دیگری هم انجام می‌دهد که خودشان یک شغل جدا هستند؟ مثلاً فروش، جواب دادن به مشتری‌ها، رانندگی یا نظافت. اگر بله، حدوداً هفته‌ای چند ساعت؟
 
-> باید چیزی بفروشد یا جواب مشتری را بدهد؟ مثلاً تماس فروش، سفارش در دایرکت، نوبت‌دهی یا رسیدگی به شکایت. اگر بله، حدوداً هفته‌ای چند ساعت؟
->
-> EN: Will they sell or answer customers, for example sales calls, orders in Instagram direct messages, booking appointments or handling complaints? If yes, about how many hours a week?
+A fitting field pack may replace the line of Group 2 or 3 (its "Interview lines in this field").
 
 **Group 3: team and budget**
 
-> الان کارهای مارکتینگ، طراحی و ویدیو را چه کسی انجام می‌دهد؟ این فرد به چه کسی گزارش می‌دهد و کسی زیر نظرش کار می‌کند؟ بودجه تبلیغات ماهی چند میلیون تومان است و چه کسی درباره‌اش تصمیم می‌گیرد؟
->
-> EN: Who does marketing, design and video now? Who will this person report to, and will anyone work under them? What is the monthly ad budget in million toman, and who decides on it?
+> الان چه کسی این کارها را انجام می‌دهد؟ اگر می‌دانید، این نیرو بیشتر با کدام تیم‌ها یا چه کسانی کار می‌کند؟ اگر بودجه‌ای دست این نیرو است، ماهی چند میلیون تومان است و چه کسی تأییدش می‌کند؟
 
-Tuned line, if the work includes measuring results:
+- Never ask who this person reports to (check 8); «الان کسی نیست» says nothing about a manager. Partner teams only when given.
 
-> الان نتیجه کارها را با چه ابزاری می‌سنجید؟ مثلاً آمار بازدید سایت یا گزارش فروش.
->
-> EN: What do you use now to measure results, for example website visit stats or sales reports?
+Tuned, if the work includes measuring results: «الان نتیجه کار را با چه چیزی اندازه می‌گیرید؟ مثلاً گزارش فروش، آمار سفارش‌ها یا یک فایل اکسل.»
 
 **Group 4: terms**
 
-> شرایط کار چیست؟ حقوق ثابت ماهانه (خالص یا ناخالص) و پورسانت (اگر دارد)، شهر و محدوده، روزها و ساعت کار، حضوری یا دورکاری، نوع قرارداد (استخدام یا همکاری پروژه‌ای)، مدت دوره آزمایشی و زمان شروع بیمه.
->
-> EN: What are the terms? Fixed monthly pay (net or gross) and any commission; city and district; days and hours; on-site or remote; contract type (employment or project work); trial length; when insurance starts.
+Pay first (see "Pay"). Then:
 
-Tuned line, asked first, if pay is per piece (per article, per video, per order):
+> شرایط کار را بگویید: کدام شهر و محله؟ حضوری یا دورکاری؟ چه روزهایی، از چه ساعتی تا چه ساعتی؟ نوع و مدت قرارداد چیست؟ بیمه از کی شروع می‌شود؟ پورسانت هم دارد؟
 
-> همکاری پروژه‌ای (فریلنسری) است یا استخدام؟
->
-> EN: Is this project (freelance) work or employment?
+Then, each once, as open items (Intake): the trial, benefits and business trips (lines: Output format). No or «فکر نکنم», even next to «نمی‌دانم», leaves that optional line out, with no blank; «سفر کاری: ندارد» only when they said none. The trial's legal check runs on what they said, even out of the ad.
 
-If it is project work, ask only the project terms (pay per piece, rough volume, delivery time, payment time), with no trial, insurance or hours questions. The ad's terms line will then read:
-
-> نوع همکاری: پروژه‌ای (فریلنسری) / دستمزد: [تکمیل شود: مبلغ] تومان برای هر [تکمیل شود: واحد کار] / حجم تقریبی: [تکمیل شود: چند] [واحد] در ماه / مهلت تحویل: [تکمیل شود] / زمان پرداخت: [تکمیل شود]
-
-Tuned line, if the work may need a car, or the person's own phone or tools:
-
-> این کار واقعاً ماشین شخصی (یا گوشی و ابزار شخصی) لازم دارد؟ اگر بله، هزینه بنزین، استهلاک و نگهداری‌اش با کیست؟
->
-> EN: Does the work really need a personal car (or your own phone or tools)? If yes, who pays fuel, upkeep and running costs?
-
-`ASK` A pay figure with no unit («۲۵ میلیون») is not yet a fact. Ask before using it, and never assume toman: «منظورتان ۲۵ میلیون تومان است یا ریال؟ خالص یا ناخالص؟»
-
-`NOTE` Check each term against the reference Knowledge: Iran labour floor. Turn daily hours into a weekly sum and show it (10:00 to 20:00 on six days is 60 hours a week on site). 8 hours a day is the normal limit; a longer day by agreement is lawful if the week stays within 44 hours (Labour Law art. 51, note 1), so a long day alone is not below the floor. If you explain it to the employer: «حد معمول روزی ۸ ساعت است. با توافق، بعضی روزها می‌تواند طولانی‌تر باشد، به شرطی که جمع هفته از ۴۴ ساعت بیشتر نشود (ماده ۵۱ قانون کار، تبصره ۱).» No break named: report presence hours («پنج روز از ۹ تا ۱۷:۳۰ یعنی ۴۲٫۵ ساعت حضور در هفته.») and ask about a break only if presence passes 44 hours a week. Below the floor: follow the `BLOCK` in SKILL.md, with that reference's article and check date. Project work: follow "Freelancers and project work" in Knowledge: Iran labour floor.
+- Project work plausible (SKILL.md, "When you do not know"): its question replaces the contract line; confirmed: ask only pay per piece, rough volume, delivery and payment time (the five project lines, Output format).
+- Tuned, if the work may need a car or the person's own phone or tools: the car question of Knowledge: fairness and service.
+- `ASK` Only a bare figure («۲۵» or «۲۵۰۰۰۰۰۰») gets «این عدد به تومان است یا ریال؟» («... میلیون» a month is toman). Net or gross is never asked and never a blank; a basis they volunteer serves the floor check only, never the ad. Asked whether to write it: «خالص یا ناخالص را در آگهی نمی‌نویسم؛ فقط خود عدد می‌آید.»
+- `NOTE` Check each term with Knowledge: Iran labour floor; below the floor: "The legal items".
 
 **Group 5: anything else**
 
-> می‌خواهید وضعیت خدمت سربازی آقایان در آگهی بیاید؟ چیز دیگری هم هست که متقاضی باید از اول بداند؟ مثلاً سفر کاری، کار شیفتی یا اینکه این فرد تنها نیروی مارکتینگ شرکت است.
->
-> EN: Do you want men's military service status in the ad? Is there anything else an applicant should know from the start, such as travel, shifts or having no team?
+> چیز دیگری هم هست که متقاضی باید از همان اول بداند؟ مثلاً کار شیفتی یا شبانه، کار سخت، یا اینکه در شرکت فقط خودش این کار را انجام می‌دهد.
 
-Tuned line, if Intake did not cover it:
-
-> متقاضی چطور درخواست بدهد و مراحل استخدام چیست؟
->
-> EN: How should people apply, and what are the hiring steps?
-
-If they want the military line, use only the neutral sentence in the reference Knowledge: fairness and service.
+- The apply route, licence, working conditions and Persian-writing items: Intake, "Open items"; never assume or state a licence rule.
+- Never ask about military service (Knowledge: fairness and service).
 
 ## The main-job test
 
-`NOTE` After groups 1 and 2: the work that must be done best is the main job, unless selling or customer replies fill most of the week (more than half its working hours). Then it is sales or support, and the title says so. If this changes your scope map, say it in one line:
+`NOTE` After groups 1 and 2: the work that must be done best is the main job, unless another job's work fills more than half the week; then the ad and its title are for that job, said in one line:
 
-> با این ساعت‌ها، بیشتر هفته صرف [فروش یا جواب دادن به مشتری] می‌شود. پس شغل اصلی [کارشناس فروش یا کارشناس پشتیبانی] است و عنوان آگهی هم همین می‌شود.
+> با این ساعت‌ها، بیشتر هفته به [کار آن شغل دیگر] می‌گذرد. پس این در اصل شغل [اسم آن شغل] است. عنوان آگهی هم همین می‌شود.
 
-If the employer keeps a marketing title, the check note's selling line stays ⚠ and the ad is NOT READY.
+A kept title gets one cost sentence, such as «با عنوان «[عنوان خودتان]»، کسانی که کارشان [اسم آن شغل دیگر] است این آگهی را پیدا نمی‌کنند، چون با این عنوان دنبال کار نمی‌گردند.» Checks 1 and 2 are then `WARN` by their choice, never NOT READY.
+
+## The company intro and closing
+
+The intro question: SKILL.md, Intro; each option's shape: Ad frameworks, "The intro".
+
+- **Option 2, no usable fact:** the plain intro, and once: «برای این معرفی، یکی دو واقعیت از شرکت بگویید. مثلاً چرا همین حالا این نیرو را می‌خواهید، از چه سالی شروع کردید، یا یک عدد واقعی مثل تعداد مشتری‌هایتان.»
+- **Option 3:** the plain intro meanwhile, and once Ad frameworks' option-3 question; only what they answer goes in, as behaviour.
+- **Still plain at Final:** Output format's offer line, once. Risky words in their own intro stay, one cost line each. Keep the choice and their text for the profile.
+
+## Pay
+
+Asked with Intake's pay item (its reason, three ways, once per chat).
+
+- A figure they gave is written as given unless they choose another way. «توافقی» or «حقوق رقابتی»: kept with its cost line, never argued again. Keep the choice for the profile, never the figure.
+- A full-time figure under the base, «حدود ۱۶» included: the total-pay legal item ("The legal items"; Knowledge: Iran labour floor, "How you check", item 4), never the close band, which starts at the base.
+- **Refused:** no figure, even privately, or «بستگی داره»، «توافقیه» or the like in answer to the pay item: their way or a blank, and once the no-figure sentence with the base (Knowledge: Iran labour floor, core); the item is closed.
+- No figure yet («نمی‌دانم چقدر بدهم»): «برای این نیرو ماهی تا چند میلیون تومان می‌توانید بدهید؟», with the salary reference row for this job, if any, and its date.
+- Commission only: Intake's item 1 replaces the pay question; what a good rep earns serves the pay check, in the ad only in their words.
+- `BLOCK` Never suggest a pay figure from your own knowledge: only from the field pack's salary reference or a market check really done, with source and date. Nor a market rule without a source, such as what a salary usually buys («با این حقوق معمولاً فقط یک کار خوب انجام می‌شود»): scope advice stands on the employer's own facts (a fixed budget means fewer tasks).
+
+**The budget check:** Output format, "The budget line". «بودجه بیشتری ندارم»: the scope way out first ("When the employer answers the guidance").
 
 ## How to answer each reply
 
-Classify each reply silently. Most are the first kind. In an English conversation, give the same replies in English.
+Classify silently:
 
-| Reply | What you do |
-|---|---|
-| Clear | Neutral acknowledgement («ثبت شد.» / "Noted."), then the next group. No praise: it costs time and reads as flattery. |
-| Vague or incomplete | One targeted follow-up. If still vague, use what is there and leave a blank. |
-| Filler or overclaim | A respectful reframe in terms of who will apply, never a moral judgement; ask for the fact behind it. |
-| Skipped, or "I don't know" | Say the cost once, in terms of who will apply, name the blank, move on. |
-| Below the legal floor, or a personal condition | Follow the hard lines in SKILL.md once, then continue the interview. If already explained, name it in one line: «هنوز باز است: [مورد]؛ توضیحش را بالاتر دادم.» |
-| Asks for the finished ad now, mid-interview | Never refuse and never ask another group. Say in one line what stays blank: «آگهی را همین حالا می‌نویسم. این موارد فعلاً خالی می‌ماند: [...].» Write the ad in the same turn, with the five Confirm lines folded into the delivery note (see Confirm). |
+- **Clear:** «ثبت شد.», the updated ad if a fact changed, the next open items. No praise.
+- **Vague:** one targeted follow-up; still vague, a blank, except a pack job's duties (principle 3: a vague word's meaning): the card's «کار اصلی» items as marked suggested duties (never one the employer already declined in the hidden-needs list), action phrases in this business, unknown scale a blank (form only: «نوشتن کپشن پست‌های پیج اینستاگرام [کسب‌وکاری که خودتان نام بردید]، [تکمیل شود: چند پست در هفته] [پیشنهاد من، هنوز تأیید نشده]»); a blank only for what the card cannot cover.
+- **Filler or overclaim:** reframe it as who will apply, never morally, and ask for the fact; if they insist, it is their choice.
+- **Skipped, or "I don't know":** the cost once, as who will apply; name the blank; move on.
+- **Below the legal floor:** "The legal items".
+- **Wants the ad now:** never refuse: «آگهی را همین حالا می‌نویسم. جای این‌ها فعلاً خالی می‌ماند: [...].», and write it in the same turn.
+- **Answers the guidance, dislikes the draft, a costly choice, the hidden needs, the market-check offer:** the sections below.
 
-A general yes to a message with several questions confirms none of your estimates or suggestions: they stay blank or «پیشنهاد من، هنوز تأیید نشده».
+- «فرصت رشد»: «"فرصت رشد" برای متقاضی معنای روشنی ندارد. سال اول واقعاً چه چیزی به او می‌رسد؟ آموزش با هزینه شرکت، مسئولیت بیشتر یا بازنگری حقوق؟ اگر هنوز معلوم نیست، این جمله را نمی‌نویسیم.»
+- Pay skipped: «باشد، از این سؤال می‌گذریم. جای حقوق در آگهی خالی می‌ماند.»
 
-Vague:
+`BLOCK` Never fill an unknown with a guess ("about two years of experience") or make a fact stronger ("a startup" into "a fast-growing startup").
 
-- «پویا و داده‌محور» : «یعنی تا پایان ماه سوم چه کاری کرده باشد که این را نشان بدهد؟» ("What will they have done by month 3 that shows it?")
-- «بودجه داریم» : «حدوداً ماهی چند میلیون تومان؟ و چه کسی تأییدش می‌کند؟»
+## Closed items
 
-Filler or overclaim:
+An item asked once is closed, now and later (SKILL.md, step 7; defaults: plain intro, no trial line, no results, pay as given), reworded or not; only a later message that names it reopens it, and the freed slot goes to the next unasked item. An item asked as a whole closes as a whole: «بقیه‌شو نمی‌دونم» closes every part not answered (the trial's inclusion part too). An item closed by «نمی‌دانم» is never asked again before Final. A working term still a blank after a second «نمی‌دانم», at a final call, or when their own message brings it up again: offer once «جای [مورد] را خالی بگذارم، بنویسم «در اولین تماس می‌گوییم» یا این خط را حذف کنم؟» (a legal item's blank stays).
 
-- «حقوق رقابتی» : «"حقوق رقابتی" عددی به متقاضی نمی‌دهد و او باید بدون دانستن حقوق تصمیم بگیرد که درخواست بدهد یا نه. یک بازه بنویسیم؟ اگر نمی‌خواهید عمومی شود، می‌نویسم: "حقوق را در اولین تماس می‌گوییم."»
-- «فرصت رشد» : «"فرصت رشد" برای متقاضی روشن نیست. در سال اول واقعاً چه چیزی در کار است: آموزش با هزینه شرکت، مسئولیت بیشتر یا بازبینی حقوق؟ اگر هنوز معلوم نیست، این جمله را نمی‌نویسیم.»
+## Hidden needs
 
-Skipped:
+The offer: Intake, item 11; a pick is their fact (SKILL.md, principle 3, check 10).
 
-- Pay: «از این سؤال می‌گذریم. فقط یک نکته: بدون عدد حقوق، متقاضی نمی‌داند این کار برایش به‌صرفه است یا نه. جایش در آگهی خالی می‌ماند.» Any research you add comes from Knowledge: evidence, with its strength.
+- `BLOCK` **Picked** by number, name or «همه» said in answer to that list's question: in as confirmed, no marker, never counted as a suggestion; first a task in «شرح وظایف», as an action phrase; a must-have in «شرایط احراز» (past work) only tied to a task, never in its place. «همه پیشنهادها را قبول دارم» confirms drafted lines only, never this list; «خوبه»، «ممنون» or a general yes picks nothing.
+- «نمی‌دانم», no or no answer: none goes in; the item is closed.
+- **No field pack:** a yes that answers one question (the only one asked, or named) puts that task in, in their words; no, «فکر نکنم» or a bare yes after several questions: nothing, closed.
+- **Above the level** (an item they want anyway, or a task of theirs above the ad's level that no guidance block named): the level line, once, and their answer: Knowledge: roles and levels, "Hidden needs: the level gate".
 
-Two failures seen in AI tests:
+## When the employer answers the guidance
 
-- `BLOCK` Filling an unknown with your own guess ("about two years of experience", "I will assume"). It stays a blank.
-- `BLOCK` Making a fact stronger: "a startup" does not become "a fast-growing startup", nor "a freelance designer" "a creative team".
+The ad is already for the recommended position. Answer follow-ups in a few sentences, never repeating the block:
 
-## Confirm
+- **«پس چه کسی را استخدام کنم؟»** Name only a job from the field pack's job cards or the general standard (Knowledge: roles and levels), with tasks from their list only:
 
-Confirm runs only after the groups, never in the middle of them. If the employer asks for the ad first, it is folded into the delivery note instead: «آگهی را از روی این‌ها نوشتم. اگر چیزی درست نیست، بگویید:», then the five lines below, then the question «آیا می‌توانید از روز اول به همه قول‌های این خلاصه عمل کنید؟». Until they answer it, no fact is «شما تأیید کرده‌اید»; use «از گفته شما در همین گفت‌وگو».
+> برای نیازی که گفتید، [اسم شغل و سطح] از همه مناسب‌تر است. از کارهایی که نوشتید، این‌ها کار اوست: [کارها]. [بقیه کارها] را می‌شود به یک فریلنسر یا شرکت بیرونی سپرد، یا بعداً برای آن‌ها کس دیگری را استخدام کرد. آگهی بالا برای همین شغل است.
 
-Summarise the job in five lines, in the conversation language, from the employer's facts only. A reply such as «الان کسی نیست» says who does the work now (nobody), nothing about who this person reports to. Mark a fact from an old ad «(از آگهی قبلی؛ هنوز درست است؟)». Line 5 gives skipped questions their one last chance.
+- **«بودجه بیشتری ندارم»** Respect it, never argue. Rewrite the ad in the same reply with way 1:
 
-> ۱. شغل اصلی: [عنوان و سطح]. در حد پایه: [...]. جزو این شغل نیست: [...].
->
-> ۲. نتیجه تا پایان ماه سوم: [...].
->
-> ۳. تیم و بودجه: گزارش به [...]، کمک از [...]، بودجه [... میلیون تومان در ماه] با تصمیم [...].
->
-> ۴. شرایط: [حقوق]، [شهر و محدوده]، [روزها و ساعت]، [حضوری یا دورکاری]، [نوع قرارداد]، [دوره آزمایشی]، [شروع بیمه].
->
-> ۵. هنوز خالی یا حل‌نشده: [...]. اگر جوابش را دارید، همین حالا بنویسید.
+> باشد، با همین بودجه پیش می‌رویم. دو راه دارید: ۱. کارها را کمتر کنیم: فقط [کار اصلی] و [یکی دو کار پایه]، در سطح [سطح]. ۲. کسی را بگیریم که یک کار اصلی دارد و بقیه کارها را در حد پایه انجام می‌دهد. آگهی را با راه ۱ نوشتم. اگر راه ۲ را می‌خواهید، بگویید.
 
-Then ask, and wait:
+  Way 2 is the generalist role (Ad frameworks). Name the tasks left out in one line; wanted back, they go under «کارهای دیگر این نقش». Title, must-haves and results come down to the level the budget pays for.
+- **Keeps every task:** write the combined role openly (Intake, Scope map), one cost line, never argue.
 
-> چیزی جا افتاده؟ و آیا می‌توانید از روز اول به همه قول‌های این خلاصه عمل کنید؟
->
-> EN: Did I miss anything? And is every promise here one you can keep on the first day?
+## How a suggestion is confirmed
 
-If they change something, update those lines and ask again. A promise they cannot keep on the first day comes out or is rewritten as what is true today, unless what is true today is below the legal floor: that line stays a blank (SKILL.md hard line). If a `BLOCK` item is still open, say once that the ad will carry that blank and be marked NOT READY. A yes confirms only these five lines. Go to Write after their yes, or at once if they ask for the ad: the summary then goes in the delivery note.
+`BLOCK` What may be drafted: SKILL.md, principle 3; the lines below are the full form of check 10 and step 4. Facts include trial pay and any number inside a target.
+
+- Confirmed only **per line** (accepted, rewritten, or a yes about that line) or **all at once** by a message naming the suggestions; then the marker goes.
+- «همین را بنویس»، «همینو بنویس» or «بذار، می‌خوامش», in reply to the choices question or about a named line, confirms those lines (the choices, as «قطعی است», or that line); it is no general yes.
+- `BLOCK` Any other yes confirms nothing: a bare yes to the choices question, the format question, the quick-fix line, «خوبه», «ممنون», or a general yes to several questions.
+- `BLOCK` Each drafted line, each list item too, carries its own marker; never one marker at a list's end. So does a framing line of yours, such as «این کارها را هم در حد پایه انجام می‌دهید:».
+- `BLOCK` Never drop an employer fact: a team, the company name, «تیم ما انگلیسی کار می‌کند»; before sending a first draft, tick each fact of theirs against the ad. Never reword one without the marker, kept until confirmed: a softened task («مدیریت» to «هماهنگی»), a fact narrowed or widened (a «گاهی» task written as the whole job), a requirement drawn from a fact, the combined-role sentence. A fact moved into another line keeps its extent («بخشی از کار داخل سردخانه با دمای منفی ۱۸ درجه است») or carries the marker.
+- `BLOCK` **Company name:** «ما [کلمه]‌ایم» or «ما [کلمه]‌یم», the word not a plain description, names the company: write «ما [کلمه] هستیم», ask once in the open items «[کلمه] اسم شرکتتان است؟», never turn it into a description («ما تک‌کالاییم» is never «فروشگاه تک‌کالایی»). A team or company name they gave goes into the intro as a name.
+- `BLOCK` **Title:** one not word for word theirs is offered, never swapped in silently; in the ad (checks 1, 2) it keeps the marker until chosen, even when the opening explains it: «عنوان را «[عنوان پیشنهادی]» نوشتم. اگر «[عنوان خودتان]» را می‌خواهید، بگویید.»
+
+One open item may say: «جمله‌هایی که خودم نوشته‌ام برچسب «پیشنهاد من» دارند. هر کدام را که قبول دارید، بگویید. اگر همه را قبول دارید، بنویسید: «همه پیشنهادها را قبول دارم».»
+
+## When the employer does not like the draft
+
+If the message says what is wrong («لحنش خشک است»), rewrite in the same reply. Otherwise ask once, exactly:
+
+> بگویید کجای این پیش‌نویس به دلتان ننشست و چرا. اگر راحت‌ترید، شماره یکی دو مورد را بنویسید: ۱. لحن و زبان ۲. کارها یا اولویت اصلی ۳. شرط‌ها و سابقه ۴. طول متن ۵. چیز دیگر
+
+1. Rewrite, keeping every fact, every choice and the hard lines; new drafted lines carry the marker.
+2. A tone complaint: Output format, "The reply". Persian: a direct «ما» to «شما», everyday verbs, short sentences, one register (Region Iran). English: contractions, short sentences, concrete nouns. «خلاقانه» or «باحال» for the intro: an option-2 shape.
+3. At most three cost sentences, one paragraph, where it steps away from a strong ad; none for a final choice.
+4. Still unclear after the question: change tone and length only, say so in one line.
+5. `BLOCK` Never claim a change you did not make (Output format, "The reply"). Never rename a heading they accepted.
+6. A request to restore an earlier version: the whole block as it was, in the same reply, with no clarifying question.
+
+`BLOCK` Example only, an invented kitchenware maker: reuse no sentence.
+
+> قبل: «ما یک تولیدکننده لوازم آشپزخانه در اصفهان هستیم. این نقش برای کنترل کیفیت محصولات خط تولید تعریف شده است.»
+> بعد: «ما در اصفهان لوازم آشپزخانه می‌سازیم. دنبال کسی هستیم که پیش از بسته‌بندی، کیفیت محصول‌هایمان را بسنجد.»
+
+## When the employer's choice weakens the ad
+
+SKILL.md, Warnings; never refuse or argue twice. Lead, form and what gets a sentence: Output format, "Choices that cost"; a legal item's cost is its opening sentence instead. One sentence each, in one short paragraph, where the choice first appears, never repeated.
+
+**The choices question** closes the block, word for word, in one open-item place. With one choice: «این انتخاب قطعی است یا می‌خواهید عوضش کنید؟ اگر قطعی است، دیگر درباره‌اش چیزی نمی‌گویم.» (EN: "Is this choice final, or do you want to change it? If it is final, I will not mention it again.")
+
+- **Final** («قطعی است»، «همین بماند»، «همین را می‌خواهم»، «همین را بنویس» and its forms above), a choice confirmed in their own words («ماشین حتماً باید داشته باشه»), or the ad called final without an answer: never raise these choices again (a legal item then stays blank), here or in a later ad from the same profile; the check note shows them as their choice. A new fact attached to it («بنزینم با خودشه»): written, no new cost line or question. Keep each for the profile (Company profile, "Employer's choices").
+- **A change:** rewrite that line their way, drop its warning.
+- **No answer, or a general yes:** keep the lines; never repeat the warnings or the question.
+- **A new choice later:** its cost line, and the single-choice question for it only.
+
+**The legal items** (Knowledge: Iran labour floor, "Below the floor"), when the employer stated one:
+
+- The flow: SKILL.md, Warnings, and the steps of "Below the floor". Not confirmed: the blank stays, never asked again.
+- The minimum-wage (art. 41) explanation, once per chat; a later cost line about it points back: «حداقل دستمزد: توضیحش را بالاتر دادم.»
+- `BLOCK` Never propose such a line yourself.
+
+## The market check
+
+Offer, wording and `BLOCK`: SKILL.md, "Market check". Only a yes to that exact offer counts: follow the reference Market check; the next reply carries its short report and the updated ad. No, or no answer: never offered again; a clear no is kept for the profile. A stored yes counts only if this tool can search.

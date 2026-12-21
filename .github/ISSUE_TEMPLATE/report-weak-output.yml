@@ -1,0 +1,82 @@
+name: "گزارش یک خروجی ضعیف / Report a weak output"
+description: "ابزار جایی اشتباه کرد، چیزی از خودش ساخت یا فارسی‌اش روان نبود. / The tool got something wrong, made something up, or wrote Persian that did not read well."
+title: "[خروجی ضعیف / Weak output]: "
+labels: ["weak output"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        ممنون که وقت می‌گذارید. لطفاً فقط نمونه ساختگی بنویسید. آگهی واقعی، اسم شرکت واقعی، اسم آدم‌ها، شماره تماس یا ایمیل واقعی را این‌جا نگذارید، حتی مال شرکت خودتان را.
+
+        Thank you for your time. Please use invented examples only. Do not post a real ad, a real company's name, people's names, phone numbers or emails here, not even your own company's.
+  - type: dropdown
+    id: file
+    attributes:
+      label: "از کدام فایل استفاده کردید؟ / Which file did you use?"
+      options:
+        - "full.md"
+        - "quick-fix.md"
+        - "lite.md"
+        - "مهارت نصب‌شده / The installed skill"
+        - "نمی‌دانم / I don't know"
+    validations:
+      required: true
+  - type: input
+    id: model
+    attributes:
+      label: "در کدام ابزار و مدل؟ / Which AI tool and model?"
+      description: "مثلاً ChatGPT با مدل رایگان، یا Claude Sonnet. / For example ChatGPT on the free model, or Claude Sonnet."
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: "نسخه ابزار / Tool version"
+      description: "اگر می‌دانید، از بالای فایل یا از CHANGELOG.md. / If you know it, from the top of the file or from CHANGELOG.md."
+    validations:
+      required: false
+  - type: checkboxes
+    id: problem
+    attributes:
+      label: "چه مشکلی پیش آمد؟ / What went wrong?"
+      description: "هر موردی را که پیش آمد تیک بزنید. / Tick all that apply."
+      options:
+        - label: "چیزی را نوشت که من نگفته بودم / It wrote a fact I never gave"
+        - label: "شغل یا سطح را اشتباه تشخیص داد / It misjudged the job or the level"
+        - label: "یک نکته قانونی را اشتباه گفت / It got a legal point wrong"
+        - label: "شرط سن، جنسیت، تأهل یا ظاهری نوشت که من نخواسته بودم / It wrote an age, gender, marital or appearance condition I never asked for"
+        - label: "شرطی را که خودم خواسته بودم عوض کرد یا حذف کرد / It reworded or dropped a condition I asked for"
+        - label: "هشدار را در متن آگهی گذاشت، نه در جوابش / It put a warning inside the ad instead of its reply"
+        - label: "پیشنهاد خودش را بدون علامت در آگهی گذاشت / It put its own suggestion in the ad without the marker"
+        - label: "گفت آگهی‌های مشابه را دیده، ولی لینک واقعی نداد / It said it had seen similar ads but gave no real links"
+        - label: "جوابش خیلی طولانی بود / The reply was far too long"
+        - label: "فارسی‌اش روان نبود / The Persian did not read well"
+        - label: "چیز دیگر / Something else"
+  - type: textarea
+    id: input
+    attributes:
+      label: "شما به ابزار چه دادید؟ / What did you give the tool?"
+      description: "پیام یا آگهی ساختگی‌ای که نوشتید. / The invented message or ad you wrote."
+    validations:
+      required: true
+  - type: textarea
+    id: output
+    attributes:
+      label: "ابزار چه نوشت؟ / What did the tool write?"
+      description: "فقط همان بخشی که مشکل دارد کافی است. / Only the part with the problem is enough."
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: "به نظرتان جواب خوب چه بود؟ / What would a good answer have been?"
+      description: "اختیاری. / Optional."
+    validations:
+      required: false
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: "حریم خصوصی / Privacy"
+      options:
+        - label: "این متن هیچ آگهی واقعی و هیچ اطلاعات واقعی از شرکت یا شخصی ندارد. / This contains no real company's ad or personal data."
+          required: true

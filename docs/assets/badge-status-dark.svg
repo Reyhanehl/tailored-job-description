@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="153" height="30" viewBox="0 0 153 30" role="img" aria-label="Status: v0.1.0 draft">
+<svg xmlns="http://www.w3.org/2000/svg" width="153" height="30" viewBox="0 0 153 30" role="img" aria-label="Status: v0.2.0 draft">
   <defs>
     <linearGradient id="hi" x1="0" y1="0" x2="0" y2="1">
       <stop offset="0" stop-color="#ffffff" stop-opacity="0.08"/>
@@ -9,6 +9,6 @@
   <rect x="1" y="1" width="151" height="15" rx="10" fill="url(#hi)"/>
   <g font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12">
     <text x="13" y="19.5" fill="#93a5b9">Status</text>
-    <text x="61" y="19.5" font-weight="600" fill="#fbbf24">v0.1.0 draft</text>
+    <text x="61" y="19.5" font-weight="600" fill="#fbbf24">v0.2.0 draft</text>
   </g>
 </svg>

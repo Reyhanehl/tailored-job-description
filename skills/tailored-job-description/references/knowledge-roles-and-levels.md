@@ -1,29 +1,14 @@
 # Knowledge: roles and levels
 
-Purpose: the scope rules, levels and job cards for Silent read, Brief, Scope map and Write.
+The general standard for any job, used at Silent read, Write and the scope map «کدام کارها جزو این شغل است»: scope, levels and the hidden-needs level gate, tasks in an unknown field, guidance for piled-on work, must-haves as past work, licences. A field pack adds depth for one field (so far: Field pack: marketing and growth). A job that spans two fields takes the pack of its main job; no pack fits: "A job with no field pack" below.
 
-`NOTE` Status 0.1.0: a draft written with AI help, not yet corrected by the tool's author. Parts without another basis label are `expert judgement`. Use them as `WARN` lines, never as a gate.
+`NOTE` A draft written with AI help, not yet fully reviewed by the tool's author. Parts with no other basis label are `expert judgement`: `WARN` lines, never a gate. Nothing in a field pack overrides this file or the hard lines.
 
 <!-- core -->
-Levels (expert judgement; judge by decisions, not years):
-- Junior: set tasks, guided and reviewed; never the only marketer.
-- Specialist: one area, approved budget, reports.
-- Senior: sets the method in one area; deeper, not wider.
-- Lead: runs a small team's daily work; no lead or supervisor title without people to supervise.
-- Manager: strategy, budget, team or agency; decides.
-Only marketer: usually Specialist.
-Cards (main work; not part of it):
-- Social media: posts, comments; not DM sales or support.
-- Content: text or video, one; not pro design.
-- SEO: keywords, pages, fixes with developers; not coding.
-- Performance: paid ads on approved budget; not sales.
-- CRM/lifecycle: segments, push, SMS, email, in-app, win-back; not support.
-- Growth Marketer: experiments on one funnel stage.
-- Growth Lead: growth strategy, budget, cross-team priorities, whole funnel.
-- Generalist (کارشناس دیجیتال مارکتینگ، جنرالیست): one priority plus up to 3 basic areas.
-- Brand or PR: pick one.
-- Marketing manager: plan, budget, team or agency.
-- Sales or support: not marketing; name it so.
+Levels by decisions, never years: Junior: set tasks, reviewed, never alone. Specialist: one area, approved limits. Senior: sets the method, deeper not wider. Lead: a small team's daily work; has the team. Manager: plan, budget, people; decides.
+Above-level work: never suggested; theirs: name its level; keep it or raise title and pay.
+No pack: their job name and tasks only, no tools or terms of yours.
+`ASK` once: a licence for machines, vehicles or regulated jobs, never asserted; hands-on work conditions (cold, heat, loads, safety gear; freezer, heat, chemicals: officially hard or harmful?)
 <!-- /core -->
 
 ## Scope rules
@@ -31,134 +16,112 @@ Cards (main work; not part of it):
 ### The main job test
 `official definition` `expert judgement`
 
-The main job is the work that most needs to be done excellently. The title names that job and its level, nothing else. For selling or answering customers most of the week, follow the sales line of the check note in SKILL.md.
+The main job is the work that most needs to be done excellently; if nothing stands out, the work that takes most hours. The title names that job and its level, nothing else (checks 1 and 2).
 
-Basis: the Labour Ministry's job evaluation system (circular 49240, 22 Khordad 1395) defines a job as related duties similar in type and level. ISCO-08 sets no limit on areas per person. Applying these to ads, and every number below, is expert judgement.
+Basis: the Labour Ministry's job evaluation system (circular 49240, 22 Khordad 1395) defines a job as related duties similar in type and level; ISCO-08 sets no limit on areas per person. Applying these, and every number below, is expert judgement.
 
 ### Close areas
 `expert judgement` `official definition`
 
-Two areas are close when one directly feeds the other.
+Two areas are close when one directly feeds the other. Invented examples (marketing ones are in the field pack):
 
-- نزدیک: نوشتن مقاله برای سئو؛ متن تبلیغ برای کمپین آنلاین؛ کپشن و عکس ساده برای پست؛ گروه‌بندی مشتری‌ها برای پیامک و ایمیل.
-- نزدیک نیست: تبلیغات آنلاین و فروش تلفنی؛ اینستاگرام و گرفتن سفارش در دایرکت؛ سئو و برنامه‌نویسی سایت؛ محتوای متنی و تدوین حرفه‌ای ویدیو.
+- نزدیک: ثبت سند و گزارش ماهانه حساب‌ها؛ تحویل گرفتن بار و شمارش موجودی انبار؛ جواب دادن به تلفن و نوبت‌دهی در مطب.
+- نزدیک نیست: حسابداری و فروش تلفنی؛ انبارداری و رانندگی پخش؛ آشپزی و حسابداری رستوران.
 
-Basis: official classifications treat sales, customer service, graphic design and video editing as separate jobs, with soft borders, so basic content work may sit in a marketing ad.
+Basis: ISCO-08 treats sales, customer service, driving, cleaning and bookkeeping as separate jobs with soft borders, so basic help from a neighbouring job may sit in an ad.
 
 ### How much one person can carry
 `expert judgement`
 
-- One main area plus at most two close areas, each marked «در حد پایه».
-- A generalist, only when the person is the only marketer or coordinates freelancers or an agency: one priority plus at most three areas «در حد پایه». The role is officially recognised even at entry level (`official definition`, UK Level 3 multi-channel marketer); the error is a generalist with no priority.
-- At most six tasks, basic areas included. Tasks always done together count as one (a caption and publishing the post). Never hide two areas in one line.
-- A combined role: one hire, work that truly spans areas that are not close. Title from the main job, other work listed apart with rough hours a week, and the fixed sentence in the reference Ad frameworks.
+- One main area plus at most two close areas, each marked «در حد پایه». A field pack may allow a wider shape with its own limits (the marketing generalist).
+- At most six tasks, basic ones included. Tasks always done together count as one (a caption and publishing the post; loading and checking a delivery). Never hide two areas in one line.
+- A combined role: one hire whose work truly spans areas that are not close (Ad frameworks, "A combined role").
 
-When the scope is too wide, offer two ways: narrow it to one main job, or name a combined role. The employer decides.
+## When one person is asked to do several jobs
+`expert judgement`
+
+The block's place and wording: Intake. **Signs:** one holds clearly, or two at all:
+- the tasks sort into two or more jobs, or another job's work fills a large part of the week;
+- more than one main area and two close ones, or more than six tasks;
+- hands-on work sits next to strategy, the whole budget or managing people;
+- the title joins two jobs (with «و» or a slash), or the results belong to different jobs (a sales target and a content calendar);
+- the level asked does not fit the work: 1 to 2 years for lead or manager work, or a junior who would be the only person doing it.
+
+**Not bad faith:** assume they did not know how the work splits (usually a tight budget); never accuse.
+
+**Seniority.** Years asked only show a mismatch, as a rough market sign never written in the ad: 1 to 2 years usually means junior or specialist experience; senior work needs years of owning one area's method; lead and manager work needs people or a budget already handled.
+
+**The best-fitting position.**
+1. **The real need:** the one result the employer most needs in the coming months, from their words, the purpose or the first priority.
+2. **The position** is the job that owns that result: a field pack card if one fits, or the employer's own job name.
+3. **The level** from the decisions that result needs and the support the company has: who guides the work, who sets the budget. The only person doing this work, with the owner setting direction: usually Specialist.
+4. **Its tasks:** the main ones plus at most two close areas «در حد پایه», six tasks at most, each marked main or basic.
+5. **The rest,** a sentence each: the job that usually does it, and who could (another hire, a freelancer, an agency, the owner).
+6. **Write the ad** for that position; the other shapes stay one line away (Intake); everything kept: a combined role, written openly, never refused.
+
+**Budget fit:** Output format, "The budget line"; "no sourced figure" only after the Salary reference was looked up and has no row for that job and level. Below the legal minimum: a legal item instead.
+
+## A job with no field pack
+
+`expert judgement`. Every step is `WARN` or `ASK`.
+
+1. **Name.** The employer's own job name, in the spelling job seekers search for. Never invent a title. If the title hides another job, say so once, quoting their words.
+2. **Split and sort** as Intake, "Silent read": basic help directly feeds the main job; above this level means strategy, the whole budget or managing people ("Levels" below).
+3. **Level** from decisions, with the ladder below.
+4. **Must-haves as past work** (below).
+5. **Nothing field-specific from memory:** no "usual tasks of this job" as lines, and no tools, software, machines or terms the employer did not name; hidden needs only as questions ("Hidden needs: the level gate"). With only a job title, the Intake ask applies.
+6. **Say once** the no-pack line (SKILL.md: Deliver in Persian, "When you do not know" in English).
+7. **Pay:** no pack means no salary reference; "Budget fit" above, and the level line's pay sentence is always the no-figure one.
 
 ## Levels
 `expert judgement` `official definition` `research` `law`
 
-Judge the level from decisions: who sets strategy, owns the budget, reviews the work, manages people. Never from years. «مالک رشد»، «تدوین استراتژی»، «مدیریت کل بودجه» or a company sales target point to lead or manager level, whatever the title says.
+Judge the level from decisions: who sets the plan, owns the budget, reviews the work, manages people. Words such as «تدوین استراتژی»، «مدیریت کل بودجه» or a whole-company target point to lead or manager level, whatever the title says. Each field pack adds its own signals.
 
-Basis: the Iranian private-sector texts read define no levels. In the Civil Service Management Law (art. 65, note 1; `law`, checked 25 Azar 1405) ارشد is a rank within one job and does not by itself mean managing people. UK occupational standards and ISCO-08 put final responsibility for the overall strategy and the whole marketing budget, and leading staff, at manager level (`official definition`). Iranian pay data (IranTalent figures reported by EghtesadNews, April 2026) show کارشناس with over 15 years and managers with under 3 years, so years alone do not tell the level, although pay in the same data rises with years (`research`, medium).
+Basis: the Iranian private-sector texts read define no levels. In the Civil Service Management Law (art. 65, note 1; `law`, checked 25 Azar 1405) ارشد is a rank within one job, not managing people. ISCO-08 puts planning, budgets and leading staff at manager level in every field (`official definition`). Iranian pay data (IranTalent via EghtesadNews, April 2026) show کارشناس with over 15 years and managers with under 3: years alone do not tell the level, though pay rises with them (`research`, medium).
 
 | سطح | انتظار درست | انتظار نادرست |
 |---|---|---|
-| تازه‌کار (جونیور) | کار مشخص را با راهنمایی انجام می‌دهد و یاد می‌گیرد. یک نفر کارش را بازبینی می‌کند. | تنها نیروی مارکتینگ باشد یا بودجه را به‌تنهایی مدیریت کند. اگر کسی نیست که راهنمایی‌اش کند، در این سطح استخدام نکنید. |
-| کارشناس | یک حوزه را بدون کنترل روزانه و با بودجه تأییدشده پیش می‌برد و نتیجه را گزارش می‌دهد. | استراتژی کل مارکتینگ، مدیریت آدم‌ها، مسئولیت فروش شرکت یا تخصص عمیق در چند حوزه. |
-| کارشناس ارشد | روش کار حوزه خودش را تعیین می‌کند، مسئله‌های مبهم را حل می‌کند و کار دیگران را بازبینی می‌کند. | چند شغل هم‌زمان، یا گرداندن همه مارکتینگ شرکت با عنوان و حقوق کارشناس. ارشد یعنی عمیق‌تر، نه پرکارتر. |
-| سرپرست | کار روزانه یک تیم کوچک را تقسیم و پیگیری می‌کند و بخشی از کار را خودش انجام می‌دهد. | عنوان سرپرست برای کسی که نیرویی زیر دستش نیست، یا مسئولیت نهایی استراتژی و کل بودجه. |
-| مدیر | استراتژی و بودجه با اوست، اگر تیم یا آژانسی هست آن را هدایت می‌کند، اختیار تصمیم دارد و پاسخ‌گوی نتیجه مارکتینگ است. | انجام همه کارهای اجرایی، یا پاسخ‌گویی درباره نتیجه بدون بودجه و اختیار. |
+| تازه‌کار (جونیور) | کارهای مشخص را با راهنمایی انجام می‌دهد و یاد می‌گیرد. یک نفر کارش را بازبینی می‌کند. | تنها کسی باشد که این کار را در شرکت انجام می‌دهد، یا بودجه را به‌تنهایی مدیریت کند. اگر کسی نیست که راهنمایی‌اش کند، در این سطح استخدام نکنید. |
+| کارشناس | یک حوزه را در چارچوبی که تأیید شده، بدون کنترل روزانه پیش می‌برد. نتیجه را گزارش می‌دهد. | برنامه کل بخش، مدیریت آدم‌ها، یا تخصص عمیق در چند حوزه. |
+| کارشناس ارشد | روش کار حوزه خودش را تعیین می‌کند. مسئله‌های مبهم را حل می‌کند و کار دیگران را بازبینی می‌کند. | چند شغل هم‌زمان، یا گرداندن کل بخش با عنوان و حقوق کارشناس. ارشد یعنی عمیق‌تر، نه پرکارتر. |
+| سرپرست | کار روزانه یک تیم کوچک را تقسیم و پیگیری می‌کند و بخشی از کار را خودش انجام می‌دهد. | عنوان سرپرست برای کسی که نیرویی زیر دستش نیست، یا مسئولیت نهایی برنامه و کل بودجه. |
+| مدیر | برنامه و بودجه با اوست. اگر تیم یا پیمانکاری هست، آن را هدایت می‌کند. اختیار تصمیم دارد و پاسخ‌گوی نتیجه است. | انجام همه کارهای اجرایی، یا پاسخ‌گویی درباره نتیجه بدون بودجه و اختیار. |
 
-**اگر این فرد تنها نیروی مارکتینگ شماست:** معمولاً سطح درست «کارشناس» است. در این حالت جهت کلی و بودجه را خود شما تعیین می‌کنید و او پیشنهاد می‌دهد، اجرا می‌کند و گزارش می‌دهد. اگر می‌خواهید استراتژی را هم خودش تعیین کند، این دیگر کار یک مدیر است، حتی اگر هنوز نیرویی ندارد. در این صورت باید بودجه، اختیار تصمیم و حقوق همان سطح را هم به او بدهید.
+**اگر این نیرو تنها کسی است که این کار را در شرکت شما انجام می‌دهد:** معمولاً سطح درست «کارشناس» است. جهت کلی و بودجه را خودتان تعیین می‌کنید. او پیشنهاد می‌دهد، اجرا می‌کند و گزارش می‌دهد. اگر می‌خواهید برنامه و بودجه را هم خودش تعیین کند، این دیگر کار یک مدیر است. آن وقت باید اختیار تصمیم و حقوق همان سطح را هم به او بدهید.
 
-## Job cards
-`expert judgement`, plus `official definition` where a basis line says so
+### Hands-on and trade jobs
 
-Tasks are examples. A close marketing area under «جزو این شغل نیست» may still be added «در حد پایه». No card fits: see "When you do not know" in SKILL.md.
+Workshops, warehouses, kitchens, building sites and the like use the market's own ladder: کارگر ساده، کارگر ماهر یا تکنسین، سرکارگر یا سرپرست. Use the employer's word; judge it by what the person decides and checks. `WARN` The level also sets the longest trial: 1 month for simple or semi-skilled work, 3 for skilled (Knowledge: Iran labour floor). A کارگر ساده with a 3-month trial goes to the legal-floor check.
 
-### کارشناس شبکه‌های اجتماعی (Social media specialist)
-- **کار اصلی:** برنامه و انتشار پست و استوری، کپشن، عکس و ویدیوی ساده با موبایل، جواب کامنت، گزارش ماهانه.
-- **جزو این شغل نیست:** سفارش، نوبت‌دهی و شکایت در دایرکت؛ تدوین حرفه‌ای؛ بودجه تبلیغات؛ سئو.
-- **سطح معمول:** کارشناس؛ تازه‌کار فقط با بازبینی.
-- **اشتباه رایج در عنوان:** «ادمین اینستاگرام» اسم چند شغل با حقوق متفاوت است: محتوا، دایرکت، تبلیغات یا فروش.
-- Basis: ESCO's online community manager is far broader; this list is expert judgement.
+## Hidden needs: the level gate
+`expert judgement`. The offer (source, tests, count, wording, the no-pack questions): Intake, item 11; answers: Interview, "Hidden needs". A hidden need offered under these rules and chosen by the employer is theirs (principle 3, check 10).
 
-### کارشناس محتوا، متنی یا ویدیویی (Content specialist, text or video)
-- **کار اصلی:** متنی: موضوع، نوشتن و ویرایش مقاله و متن صفحه‌ها. ویدیویی: ایده، سناریوی کوتاه، ضبط و تدوین ساده. یکی را انتخاب کنید.
-- **جزو این شغل نیست:** اداره کامل اینستاگرام، سئوی فنی، موشن‌گرافیک، طراحی و تدوین حرفه‌ای.
-- **سطح معمول:** کارشناس.
-- **اشتباه رایج در عنوان:** «تولیدکننده محتوا» که هم بنویسد، هم طراحی کند، هم تدوین کند.
-- Basis: `official definition`: ESCO's copywriter (content writer) writes; the UK Level 3 content creator also makes video.
+- **Checked:** every hidden need before it is offered and every task the employer gives, against the ad's level (the title's, or the recommended position's): the card's «سطح معمول» and «بالاتر از سطح معمول» lines, and an item's own level tag; no card: "Levels".
+- **Above the level:** an item whose level (its tag, or its line's) is above the ad's level, or a task of theirs above it. Never offered as a suggestion. When the employer wants such an item, or gives such a task, say once (the level line), never again when a guidance block already named that level:
+  «[مورد] کار سطح [سطح] است، نه [سطح فعلی]. دو راه دارید: سطح همین بماند و این کار در آگهی نیاید، یا عنوان را [سطح] کنید و حقوق را هم بالاتر ببرید.»
+  Then one line: with a dated row for that job and level in the field pack's "Salary reference": «طبق [منبع] ([تاریخ])، حقوق [شغل و سطح] حدود [رقم] میلیون تومان در ماه است.»; with none: «برای این سطح رقم حقوق منبع‌داری ندارم.» `BLOCK` Never a pay figure or a number of years from memory.
+- **Their answer:** level kept: the item stays out (their own task too, by their choice); raised: title, must-haves and level follow, pay as they give it; none or «نمی‌دانم»: a suggestion stays out, their own task stays as given, and check 3 shows its ⚠ at Final.
+- **No field pack: questions, not lines** (Intake, item 11), at the job's level. Drafted lines only after a market check really run in this chat, with source and date.
 
-### کارشناس سئو (SEO specialist)
-- **کار اصلی:** تحقیق کلمه‌های کلیدی، بهتر کردن صفحه‌های سایت، پیگیری ایرادهای فنی با برنامه‌نویس، گزارش بازدید از جست‌وجو.
-- **جزو این شغل نیست:** برنامه‌نویسی سایت، نوشتن همه مقاله‌ها، اینستاگرام، تبلیغات کلیکی.
-- **سطح معمول:** کارشناس؛ ارشد وقتی روش کار را خودش تعیین می‌کند.
-- **اشتباه رایج در عنوان:** «مدیر سئو» برای کار اجرایی، بدون تیم و بودجه.
-- Basis: `official definition`: O*NET's search marketing strategist; sources differ on paid search, so leaving it out is expert judgement.
+## Must-haves as past work
+`expert judgement`, with `research` in Knowledge: evidence
 
-### کارشناس تبلیغات آنلاین (Performance marketing specialist)
-- **کار اصلی:** اجرا و بهتر کردن کمپین با بودجه تأییدشده، آزمایش پیام و مخاطب، گزارش هفتگی هزینه و نتیجه.
-- **جزو این شغل نیست:** پیگیری تلفنی و فروش، طراحی حرفه‌ای بنر و ویدیو، تعیین کل بودجه، فروش کل شرکت.
-- **سطح معمول:** کارشناس؛ ارشد وقتی روش آزمایش و اندازه‌گیری را خودش تعیین می‌کند.
-- **اشتباه رایج در عنوان:** «دیجیتال مارکتینگ» یا «رشد» برای همین شغل.
-- Basis: no separate official occupation (nearest: ESCO's media buyer).
+- At most five, each tied to a task in the ad, never years; form, marker and kept years: Ad frameworks, "Must-haves".
+- A degree, certificate or licence only with a work reason the employer gave, or a legal requirement they named (below).
 
-### کارشناس CRM مارکتینگ (CRM and lifecycle marketing specialist)
-- **کار اصلی:** گروه‌بندی مشتری‌ها (سگمنت)، پیام‌های چرخه عمر مشتری با پوش، پیامک، ایمیل و پیام داخل اپ یا سایت (in-app)، کمپین بازگشت مشتری قدیمی، سنجش خرید دوباره.
-- **جزو این شغل نیست:** تلفن، تیکت و شکایت؛ فروش تلفنی؛ برنامه‌نویسی نرم‌افزار CRM یا رویدادهای اپ.
-- **سطح معمول:** کارشناس.
-- **اشتباه رایج در عنوان:** «CRM» در بعضی آگهی‌ها یعنی پشتیبانی؛ آن شغل پشتیبانی است.
-- Basis: no official occupation covers this; ESCO puts email and mobile marketing inside online marketer, and one official body calls a customer service job "CRM executive".
+## Licences and regulated jobs
+`law` questions are `ASK`, never asserted
 
-### کارشناس رشد (Growth Marketer)
-- **کار اصلی:** آزمایش رشد روی یک مرحله از قیف مشتری (مثلاً فعال شدن کاربر تازه یا خرید دوم)، با بودجه تأییدشده، فرضیه و معیار موفقیت روشن؛ گزارش نتیجه.
-- **جزو این شغل نیست:** استراتژی رشد، کل بودجه، اولویت‌های تیم‌های دیگر، کل قیف.
-- **سطح معمول:** کارشناس یا کارشناس ارشد.
-- **اشتباه رایج در عنوان:** «کارشناس رشد» برای کسی که کل قیف به عهده‌اش است، یا اسم تازه‌ای برای تبلیغات آنلاین.
-- Basis: the sources read define no growth occupation.
+Some jobs need a licence by law or a professional body (driving, a forklift or crane, a pharmacy or clinic, electrical work); the tool does not know these rules.
 
-### سرپرست یا مدیر رشد (Growth Lead)
-- **کار اصلی:** استراتژی رشد در کل قیف، بودجه رشد، توافق بر سر اولویت‌ها با تیم‌های محصول، فنی و عملیات، هدایت آزمایش‌ها و تیم رشد.
-- **جزو این شغل نیست:** اجرای روزانه همه کانال‌ها به‌تنهایی.
-- **سطح معمول:** سرپرست یا مدیر. مسئولیت کل قیف یعنی همین سطح، حتی بدون تیم؛ پس بودجه، اختیار و حقوقش هم لازم است. بدون تیم، عنوان «مدیر» است، نه «سرپرست».
-- **اشتباه رایج در عنوان:** «کارشناس» با شرح «مالک رشد در تمام قیف». یا عنوان و حقوق را بالا ببرید، یا کار را به یک مرحله محدود کنید.
-- Basis: follows the manager split in ISCO-08 and the UK standards.
+- `ASK` once, as one open item, when a task names a machine, a vehicle or a regulated trade: «آیا قانون یا سازمانی برای این کار مجوز یا گواهی‌نامه خاصی خواسته است؟ اگر بله، اسمش چیست؟» A must-have such as «قبلاً با لیفتراک کار کرده باشید» never replaces this question.
+- If the employer names one, write it in «شرایط احراز» in their words.
+- Never write, suggest or deny a licence rule yourself, and never name one the employer did not name.
+- If they are not sure: «اگر مطمئن نیستید، از سازمانی که این مجوز را می‌دهد یا از یک وکیل کار بپرسید.»
 
-### کارشناس دیجیتال مارکتینگ، جنرالیست (Digital marketing generalist)
-- **کار اصلی:** پیش بردن یک اولویت، حداکثر سه حوزه دیگر در حد پایه، هماهنگی با فریلنسر یا آژانس.
-- **جزو این شغل نیست:** تخصص عمیق در همه کانال‌ها، استراتژی کل شرکت، فروش و پشتیبانی، طراحی و تدوین حرفه‌ای.
-- **سطح معمول:** کارشناس.
-- **اشتباه رایج در عنوان:** «دیجیتال مارکتینگ» بدون اولویت، که پشتش چند شغل پنهان شده.
-- Basis: `official definition` for the role (UK Level 3 multi-channel marketer, ESCO's online marketer); the limits are expert judgement.
+## Shift, night, hazardous and physical work
 
-### کارشناس برند یا کارشناس روابط عمومی (Brand or PR specialist, pick one)
-- **کار اصلی:** برند: یکدست نگه داشتن پیام و ظاهر برند، بریف کمپین، هماهنگی با طراح. روابط عمومی: خبر، رسانه، رویداد و پاسخ رسمی شرکت.
-- **جزو این شغل نیست:** طراحی لوگو و گرافیک، تبلیغات کلیکی، فروش.
-- **سطح معمول:** کارشناس.
-- **اشتباه رایج در عنوان:** «روابط عمومی بالا» یعنی خوش‌برخورد، نه اسم شغل.
-- Basis: `official definition`: ESCO's brand manager and O*NET's public relations specialist are different jobs that overlap.
+Shift, night and hazardous limits, and the hard-or-harmful question: Knowledge: Iran labour floor, "Outside the office"; never in the ad. The shift pattern as given.
 
-### مدیر مارکتینگ (Marketing manager)
-- **کار اصلی:** تعیین برنامه و اولویت‌ها، مدیریت بودجه، هدایت تیم یا آژانس، پاسخ‌گویی درباره نتیجه.
-- **جزو این شغل نیست:** انجام روزانه پست، تبلیغ، سئو و طراحی به‌تنهایی؛ مدیریت تیم فروش.
-- **سطح معمول:** مدیر.
-- **اشتباه رایج در عنوان:** عنوان مدیر بدون تیم، آژانس یا بودجه.
-- Basis: `official definition`: ISCO-08 group 1221, UK Level 6 marketing manager.
-
-### کارشناس فروش یا پشتیبانی مشتری (Sales or customer support, not marketing)
-- **کار اصلی:** فروش: تماس و ویزیت، مذاکره، گرفتن سفارش، پیگیری تا پرداخت. پشتیبانی: جواب تلفن و دایرکت، ثبت نوبت، رسیدگی به شکایت.
-- **جزو این شغل نیست:** تبلیغات، محتوا، سئو و اداره اینستاگرام.
-- **سطح معمول:** مثل بقیه، از روی تصمیم و مسئولیت.
-- **اشتباه رایج در عنوان:** «بازاریاب» یا «ادمین اینستاگرام» برای کسی که بیشتر وقتش فروش یا جواب مشتری است.
-- Basis: `official definition`: sales and customer service are separate occupations.
-
-### کارشناس فروش میدانی (ویزیتور) (Field sales, not marketing)
-- **کار اصلی:** سر زدن به مغازه‌ها یا مشتری‌ها در منطقه‌ای که کارفرما می‌گوید، گرفتن سفارش، پیگیری تا پرداخت، معرفی محصول تازه.
-- **جزو این شغل نیست:** تبلیغات، تولید محتوا، اداره اینستاگرام.
-- **نتیجه ۹۰ روز اول:** تعداد مغازه‌هایی که سر می‌زند و سفارش ماهانه. عددها فقط از کارفرما؛ اگر نگفته: [تکمیل شود: چند مغازه در هفته] و [تکمیل شود: چند سفارش یا چند میلیون تومان در ماه].
-- **سطح معمول:** مثل بقیه، از روی تصمیم و مسئولیت.
-- **اشتباه رایج در عنوان:** «بازاریاب» با حقوق فقط پورسانتی.
-- **Pay:** commission only for an employee follows the commission rule in the reference Iran labour floor; until the employer answers, the pay line holds [تکمیل شود: حقوق ثابت، یا مبلغی که جمع ماهانه را تضمین می‌کند].
-- Basis: `official definition`: sales is a separate occupation from marketing; the task list is expert judgement.
+`ASK` Hands-on jobs: Intake's working-conditions question, once. The answer goes in as work, in their words (invented: «کار در سردخانه با دمای منفی ۱۸ درجه»); a physical demand only as given, as work («جابه‌جا کردن بار تا [تکمیل شود: چند] کیلو»), never a trait of a person, never replacing a condition they stated.
