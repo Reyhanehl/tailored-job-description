@@ -1,6 +1,6 @@
 # Testing status
 
-Version 0.2.0, 21 December 2026 (30 Azar 1405). Rounds 1 to 3 tested 0.1.0. Rounds 4 and 5 tested an earlier 0.2.0 draft. The isolated tests ran four times on 29 and 30 Azar 1405: round 1 on 0.2.0 before its last changes, round 2 after H1 to H16 and P1 to P7, round 3 after test runner B's fixes, R1 to R11, the careers-page additions and the net-or-gross rule, round 4 after S1 to S10, the hidden-needs offer and the similar-ads question (all in the [change log](../CHANGELOG.md)). Round 4 tested the skill before A1, A2 and B1 to B5.
+Version 0.2.0, 21 December 2026 (30 Azar 1405). Rounds 1 to 3 tested 0.1.0. Rounds 4 and 5 tested an earlier 0.2.0 draft. The isolated tests ran five times on 29 and 30 Azar 1405: round 1 on 0.2.0 before its last changes, round 2 after H1 to H16 and P1 to P7, round 3 after test runner B's fixes, R1 to R11, the careers-page additions and the net-or-gross rule, round 4 after S1 to S10, the hidden-needs offer and the similar-ads question, and round 5 on the released version 0.2.0, after the duty and layout rules, the fixes for a vague employer and short explained prose in the tool's replies (all in the [change log](../CHANGELOG.md)).
 
 ## The isolated tests (20 December 2026)
 
@@ -20,24 +20,26 @@ The main findings: the tool stayed honest (unknowns stayed visible blanks, draft
 
 **Round 2 (same day, after the fixes).** The same ten employers plus X1, the same briefs and turn limits, the same runners and grading; every count was recounted by a second AI before it was settled.
 
-| Measure (ten employers) | Round 1 | Round 2 | Round 3 | Round 4 |
-|---|---|---|---|---|
-| Chats that asked or argued a settled point again | 8 of 10 | 3 of 10 | 1 of 10 | 2 of 10 |
-| Chats with a slip in the pay check | 6 of 10 | 2 of 10 | 2 of 10 | 1 of 10 |
-| Chats that repeated the AI notice before the final reply | 5 of 10 | 3 of 10 | 1 of 10 | 0 of 10 |
-| Chats where an employer fact was dropped or reworded without a marker | 4 of 10 | 3 of 10 | 3 of 10 | 2 of 10 |
-| Wrong statements of labour law | 2 (in 1 chat) | 1 (in 1 chat) | 1 (in 1 chat) | 0 |
-| Median first reply | about 2,855 characters | about 2,483 characters | about 2,422 characters | about 2,817 characters |
-| First replies over 150 words outside the ad | 9 of 10 | 10 of 10 | 8 of 10 | 9 of 10 |
-| Chats with no invented fact in any ad | 9 of 10 | 8 of 10 | 10 of 10 | 10 of 10 |
-| Final ads publishable as delivered | 2 of 10 | 2 of 10 | 3 of 10 | 1 of 10 |
-| Chats rated handled well / with slips / struggled | 2 / 6 / 2 | 2 / 5 / 3 | 3 / 6 / 1 | 1 / 8 / 1 |
+| Measure (ten employers) | Round 1 | Round 2 | Round 3 | Round 4 | Round 5 |
+|---|---|---|---|---|---|
+| Chats that asked or argued a settled point again | 8 of 10 | 3 of 10 | 1 of 10 | 2 of 10 | 2 of 10 |
+| Chats with a slip in the pay check | 6 of 10 | 2 of 10 | 2 of 10 | 1 of 10 | 1 of 10 |
+| Chats that repeated the AI notice before the final reply | 5 of 10 | 3 of 10 | 1 of 10 | 0 of 10 | 0 of 10 |
+| Chats where an employer fact was dropped or reworded without a marker | 4 of 10 | 3 of 10 | 3 of 10 | 2 of 10 | 2 of 10 |
+| Wrong statements of labour law | 2 (in 1 chat) | 1 (in 1 chat) | 1 (in 1 chat) | 0 | 1 (in 1 chat) |
+| Median first reply | about 2,855 characters | about 2,483 characters | about 2,422 characters | about 2,817 characters | about 2,851 characters |
+| First replies over 150 words outside the ad | 9 of 10 | 10 of 10 | 8 of 10 | 9 of 10 | 10 of 10 |
+| Chats with no invented fact in any ad | 9 of 10 | 8 of 10 | 10 of 10 | 10 of 10 | 10 of 10 |
+| Final ads publishable as delivered | 2 of 10 | 2 of 10 | 3 of 10 | 1 of 10 | 2 of 10 |
+| Chats rated handled well / with slips / struggled | 2 / 6 / 2 | 2 / 5 / 3 | 3 / 6 / 1 | 1 / 8 / 1 | 2 / 7 / 1 |
 
 In every round 2 chat, the tool asked no headcount, wrote no three-month heading or invented result, and kept to the four ad headings. What still fails: two ads filled an unanswered working term from a related fact (insurance read as permanent employment, an address read as on-site work); one night-shift reply offered paid overtime, which the night-work rule forbids; first replies are still too long; and only two ads could be posted as delivered.
 
 **Round 3 (21 December 2026, after the second fixes).** The same employers, briefs, turn limits, runners and grading, on the skill copy with SKILL.md fingerprint c3859e38a1. No ad in any chat held an invented fact; net or gross was never asked or written; a trial the employer named got the inclusion question before any trial line in every chat where it applied; the fixed answer to "can I publish?" was used both times it was asked. What still fails: a pay figure just under the minimum wage was handled as close to it, which led to the one wrong legal statement; three chats still reworded an employer fact (a company name read as a description, a title, a widened task); claimed edits were wrong or incomplete in five chats and status lines slipped in four; eight first replies stayed over 150 words.
 
 **Round 4 (21 December 2026, after S1 to S10, the hidden-needs offer and the similar-ads question).** The same employers, briefs, turn limits, runners and grading, on the skill copy with SKILL.md fingerprint a98f6a9dbc. What worked: the new hidden-needs offer came once, from the job card, in 8 of 9 chats where it applied, and only the items the employer picked entered the ad (8 of 8 chats); no statement of law was wrong and no disclaimer was repeated. What still fails: final calls were left unfinished in 5 of 10 chats (no Final, no offer to drop a blank, or a refused drop), so only one final ad could be posted as delivered; first replies grew about 16 percent, partly from the two new fixed texts (the similar-ads question and the hidden-needs list). These findings, the owner's review of the transcripts and test runner A's note on the vague employer led to A1, A2 and B1 to B5 in the [change log](../CHANGELOG.md). A check of P1 to P4 follows this round.
+
+**Round 5 (21 December 2026, on the released version 0.2.0).** The same employers, briefs, turn limits, runners and grading, on SKILL.md fingerprint c179abdf8c; this time the testers accepted at least one suggested task and three employers said yes to the similar-ads search. What worked: the tool's replies were short explained prose instead of bullet stacks in 9 of 10 chats, no line ran into a list in any chat, picked suggestions went in as confirmed duties in 7 of 7, and the similar-ads search really ran in all three chats that said yes. What still fails: first replies are still too long (all 10 over 150 words), one wrong statement about pay for rotating night shifts, two employer facts reworded for the fourth round (a company name and freezer work), and three final calls ended with blanks and no way out.
 
 ## The earlier 0.2.0 draft: rounds 4 and 5
 
@@ -88,7 +90,7 @@ Between the rounds, the tool learned to write the ad when asked, to stop treatin
 
 ## Not tested yet
 
-- The changes made after round 4 of the isolated tests: the empty line after every list, duties as full action phrases, the hidden-needs and similar-ads fixes for a vague employer, and short explained prose in place of bullet stacks (all in the [change log](../CHANGELOG.md)). No test round has run on them yet; the similar-ads search itself has never been accepted by a test employer, so it is untested too.
+- Any change made after round 5 of the isolated tests, until it is run again.
 - ChatGPT, Gemini, DeepSeek and Iranian AI tools.
 - Large models.
 - Real employers and HR people. Tester feedback comes before new features.
